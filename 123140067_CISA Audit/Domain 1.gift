@@ -1,0 +1,807 @@
+// Soal 1 - 25: Domain 1 (The Process of Auditing Information Systems)
+
+::Soal 1:: Miftahul, seorang juruaudit SI, sedang menilai sistem kasir dwimonitor dan pintu keselamatan automatik yang dibangunkan untuk sebuah kedai langsir. Beliau mendapati bahawa pengaturcara yang menulis kod untuk pintu keselamatan tersebut juga diberikan hak akses untuk memadam log penggera harian di pelayan produksi. Apakah kelemahan kawalan paling kritikal yang perlu dianalisis dalam senario ini? {
+~A. Sistem dwimonitor mungkin menggunakan terlalu banyak memori pada pelayan.
+=B. Pelanggaran prinsip pengasingan tugas (Segregation of Duties) yang membolehkan penipuan atau kesilapan disembunyikan tanpa dikesan.
+~C. Kos penyelenggaraan pintu keselamatan akan melepasi belanjawan kedai.
+~D. Pengaturcara tidak diberikan pampasan kewangan yang mencukupi untuk tugas tambahan tersebut.
+#### Analisis Taksonomi Bloom (Analisis): Juruaudit perlu memecahkan interaksi peranan logik. Memberikan akses pembangunan (penulisan kod) dan fungsi operasi/pentadbiran (memadam log) kepada orang yang sama merosakkan pengasingan tugas. Individu ini berpotensi mengubah kod untuk membenarkan kecurian dan memadam log penggera untuk menutup jejaknya tanpa dikesan.
+}
+
+::Soal 2:: Dokumen Piagam Audit (Audit Charter) merupakan instrumen penting dalam tadbir urus jabatan audit dalaman. Untuk memastikan jabatan audit mempunyai kebebasan (independence) dan objektiviti yang mutlak, dokumen ini perlu diluluskan secara analitikal oleh: {
+~A. Ketua Pegawai Maklumat (CIO).
+~B. Pengurus Projek IT.
+=C. Lembaga Pengarah atau Jawatankuasa Audit peringkat tertinggi.
+~D. Vendor perisian keselamatan luaran.
+#### Analisis Taksonomi Bloom (Analisis): Piagam audit memberikan kuasa, skop, dan tanggungjawab kepada fungsi audit. Untuk mengelakkan konflik kepentingan atau halangan daripada pengurusan operasi (seperti CIO), piagam ini wajib diluluskan oleh pihak autoriti tertinggi organisasi, iaitu Jawatankuasa Audit di bawah Lembaga Pengarah.
+}
+
+::Soal 3:: Semasa menyemak proses ujian bagi sebuah aplikasi pendidikan interaktif kanak-kanak berkeperluan khas, Andini mendapati pasukan pembangun menggunakan data rekod kesihatan sebenar murid-murid tersebut dalam persekitaran ujian. Berdasarkan metodologi pengauditan dan analisis risiko, apakah langkah pertama yang perlu diambil oleh Andini? {
+=A. Melaporkan segera pelanggaran kawalan privasi ini sebagai penemuan audit yang material kerana data sensitif terdedah di persekitaran yang tidak selamat.
+~B. Meminta pasukan pembangun untuk menukar warna latar belakang aplikasi.
+~C. Menasihati pasukan untuk mempercepatkan proses ujian ke fasa produksi.
+~D. Mengabaikan penemuan tersebut kerana data sebenar memberikan hasil ujian yang paling tepat.
+#### Analisis Taksonomi Bloom (Analisis): Persekitaran ujian (Testing/Dev) biasanya mempunyai kawalan keselamatan yang jauh lebih lemah berbanding persekitaran pengeluaran. Menggunakan data peribadi yang sangat sensitif (Personally Identifiable Information/PII) tanpa proses penganoniman (masking/sanitization) adalah pelanggaran privasi data yang membawa risiko perundangan yang besar.
+}
+
+::Soal 4:: Pendekatan Pengauditan Berasaskan Risiko (Risk-Based Auditing) secara analitikal mengutamakan peruntukan sumber daya jabatan audit berdasarkan: {
+~A. Permintaan dan keutamaan peribadi Ketua Pegawai Eksekutif (CEO).
+~B. Sistem IT yang paling mudah dan cepat untuk diaudit.
+=C. Penilaian objektif terhadap kemungkinan ancaman (likelihood) dan impak material (impact) operasi ke atas objektif perniagaan.
+~D. Jumlah belanjawan tahunan jabatan IT.
+#### Analisis Taksonomi Bloom (Analisis): Pendekatan berasaskan risiko memastikan bahawa kawasan atau sistem yang mempunyai pendedahan risiko paling tinggi terhadap kelangsungan operasi perniagaan disemak terlebih dahulu. Ia memaksimumkan pulangan pelaburan (ROI) bagi fungsi audit itu sendiri dengan tidak membazirkan masa pada sistem berisiko rendah.
+}
+
+::Soal 5:: Semasa program digitalisasi di Kampung Way Nipah, Kristof dan Prima ditugaskan untuk mengaudit proses penukaran data (data conversion) ribuan borang demografi fizikal ke dalam pangkalan data. Untuk menganalisis dan membuktikan bahawa tiada rekod penduduk yang tertinggal, teknik audit substantif manakah yang paling sesuai digunakan? {
+~A. Temu bual bersama ketua kampung mengenai pandangan beliau terhadap sistem.
+~B. Pemerhatian (observation) terhadap petugas yang sedang menaip data.
+=C. Mengira semula dan membandingkan total kelompok (Batch Totals) dan kiraan rekod (Record Counts) daripada fail sumber asal dengan log sistem sasaran.
+~D. Menilai kod sumber (source code) aplikasi pangkalan data.
+#### Analisis Taksonomi Bloom (Analisis): Untuk mengesahkan asersi kelengkapan (completeness), teknik pengumpulan bukti substantif yang membandingkan output angka secara terus adalah diwajibkan. "Batch Totals" dan "Record Counts" memberikan bukti matematik yang objektif bahawa 100% data sumber telah berjaya dipindahkan.
+}
+
+::Soal 6:: Di dalam metodologi penilaian risiko audit SI, kerentanan sesuatu sistem sebelum mengambil kira apa-apa kawalan pampasan atau mitigasi yang dipasang oleh pihak pengurusan dikenali secara analitikal sebagai: {
+~A. Risiko Kawalan (Control Risk)
+~B. Risiko Pengesanan (Detection Risk)
+=C. Risiko Semula Jadi (Inherent Risk)
+~D. Risiko Sisa (Residual Risk)
+#### Analisis Taksonomi Bloom (Analisis): Definisi risiko. "Inherent Risk" ialah tahap pendedahan awal. Sebagai contoh, sistem perbankan internet yang terdedah ke web awam mempunyai Risiko Semula Jadi yang sangat tinggi terhadap penggodaman semata-mata kerana sifat sistemnya, walaupun sebelum sebarang firewall dipasang.
+}
+
+::Soal 7:: Seorang juruaudit gagal mengenal pasti ralat logik pengiraan yang material dalam sebuah sistem kewangan walaupun telah melaksanakan prosedur ujian secara terperinci. Dalam model risiko audit, kegagalan ini diklasifikasikan sebagai: {
+=A. Risiko Pengesanan (Detection Risk)
+~B. Risiko Semula Jadi (Inherent Risk)
+~C. Risiko Kawalan (Control Risk)
+~D. Risiko Perniagaan (Business Risk)
+#### Analisis Taksonomi Bloom (Analisis): Risiko Audit = Inherent Risk x Control Risk x Detection Risk. "Detection Risk" adalah satu-satunya komponen yang dikawal langsung oleh juruaudit. Ia berlaku apabila metodologi persampelan atau prosedur ujian yang digunakan oleh juruaudit terlepas atau gagal menangkap penyelewengan yang wujud.
+}
+
+::Soal 8:: Jabatan operasi IT telah menukar konfigurasi penghala (router) tanpa mendapatkan kelulusan daripada Lembaga Penasihat Perubahan (CAB). Ini mengakibatkan gangguan rangkaian selama dua jam. Kegagalan proses ini diklasifikasikan oleh juruaudit sebagai penzahiran: {
+~A. Risiko Semula Jadi (Inherent Risk)
+=B. Risiko Kawalan (Control Risk)
+~C. Risiko Persampelan (Sampling Risk)
+~D. Risiko Rantaian Bekalan (Supply Chain Risk)
+#### Analisis Taksonomi Bloom (Analisis): Analisis kegagalan perlindungan. Polisi Pengurusan Perubahan wujud untuk mengelakkan gangguan. Apabila polisi atau mekanisme kawalan dalaman gagal mencegah, mendeteksi, atau membetulkan kesilapan (seperti staf melanggar prosedur), ia dirujuk secara teknikal sebagai Risiko Kawalan (Control Risk).
+}
+
+::Soal 9:: Juruaudit menggunakan Teknik Audit Bantuan Komputer (CAATs) untuk menarik log transaksi aplikasi pembelian. Juruaudit kemudiannya menapis data tersebut untuk mencari bil yang dibayar melebihi had kredit. Secara analitikal, ujian ini merupakan contoh prosedur: {
+~A. Ujian Pematuhan (Compliance Testing)
+=B. Ujian Substantif (Substantive Testing)
+~C. Penilaian Kendiri Kawalan (Control Self-Assessment)
+~D. Semakan Rakan Sebaya (Peer Review)
+#### Analisis Taksonomi Bloom (Analisis): Ujian Pematuhan membuktikan bahawa sesuatu kawalan wujud dan berfungsi (contohnya: menyemak sama ada fail dasar ditandatangani). Ujian Substantif mengumpulkan bukti mengenai keabsahan dan integriti pemprosesan *data sebenar* (contohnya: mengira nilai baki, mencari transaksi palsu/lebihan seperti dalam soalan ini).
+}
+
+::Soal 10:: Semasa fasa perancangan audit untuk pusat data, juruaudit menemuramah pengurus IT mengenai prosedur penggiliran sandaran (backup). Pengurus tersebut secara lisan mengesahkan bahawa sandaran dihantar ke luar lokasi setiap hari. Apakah tahap kebolehpercayaan analitikal bagi bukti ini? {
+~A. Sangat tinggi, kerana maklumat diberikan oleh pengurus peringkat kanan.
+=B. Rendah, kerana ia hanyalah bukti lisan (inquiry) yang tidak disokong oleh bukti pemerhatian langsung atau dokumentasi log sistem.
+~C. Sederhana, kerana pengurus IT tidak mempunyai motif untuk menipu.
+~D. Mutlak, bukti ini boleh disimpulkan tanpa pengujian lanjut.
+#### Analisis Taksonomi Bloom (Analisis): Hierarki kebolehpercayaan bukti audit. Bukti yang diperoleh secara terus oleh juruaudit (melalui sistem IT secara bebas atau pemerhatian) adalah yang paling kukuh. Bukti lisan/temu bual (inquiry) dari auditee adalah bentuk bukti paling lemah dan sentiasa wajib disokong (corroborated) oleh ujian substantif/pematuhan.
+}
+
+::Soal 11:: Bagi menguji sama ada pekerja IT baharu telah diberikan tahap akses yang sejajar dengan huraian kerja mereka (Job Description), juruaudit memilih sampel rawak 50 borang kelulusan akses. Metodologi pemilihan sampel yang menganalisis kekerapan kehadiran atau ketiadaan sesuatu sifat (Lulus/Gagal) dipanggil: {
+~A. Persampelan Pembolehubah (Variable Sampling)
+=B. Persampelan Atribut (Attribute Sampling)
+~C. Persampelan Berstrata (Stratified Sampling)
+~D. Persampelan Penemuan (Discovery Sampling)
+#### Analisis Taksonomi Bloom (Analisis): Atribut vs Variabel. Persampelan atribut digunakan untuk ujian pematuhan yang mengukur kejadian biner (Ya/Tidak, Lulus/Gagal, Wujud/Tidak wujudnya tanda tangan kelulusan). Persampelan pembolehubah digunakan untuk ujian substantif yang mengukur nilai berangka (contohnya: nilai wang atau keseimbangan akaun).
+}
+
+::Soal 12:: Selepas mendapati bahawa proses pendaftaran vendor sering dipintas oleh eksekutif perolehan, juruaudit menetapkan matlamat untuk mencari *sekurang-kurangnya satu* contoh penipuan invois fiktif dalam pangkalan data. Teknik persampelan statistik analitikal manakah yang harus direka? {
+~A. Perbezaan Anggaran (Difference Estimation)
+~B. Persampelan Atribut (Attribute Sampling)
+=C. Persampelan Penemuan (Discovery Sampling)
+~D. Persampelan RAWAK (Random Sampling)
+#### Analisis Taksonomi Bloom (Analisis): Persampelan Penemuan (Discovery Sampling) adalah jenis persampelan atribut khusus. Ia digunakan terutamanya apabila objektif juruaudit adalah untuk menyiasat kecurigaan penipuan, penggelapan, atau pelanggaran pematuhan kritikal di mana jangkaan ralat sepatutnya sifar. Jika satu ralat dijumpai, juruaudit akan berhenti dan mengembangkan ruang lingkup siasatan.
+}
+
+::Soal 13:: Semasa melaksanakan teknik persampelan, juruaudit menetapkan tahap keyakinan (Confidence Level) pada 95%. Secara matematik dan analitikal, penanda ini bermaksud bahawa: {
+~A. Juruaudit akan membiarkan 95% transaksi tidak diuji.
+~B. Ralat maksimum yang dibenarkan dalam populasi tersebut ialah 95%.
+=C. Terdapat tahap risiko yang boleh diterima (Acceptable Risk) sebanyak 5% bahawa sampel tersebut tidak mewakili profil populasi sebenar.
+~D. Hanya 5% daripada keseluruhan pangkalan data akan diuji.
+#### Analisis Taksonomi Bloom (Analisis): Tahap Keyakinan dan Risiko adalah berkadar songsang. Tahap keyakinan 95% menunjukkan juruaudit inginkan kepastian matematik yang tinggi, bermakna mereka menerima risiko sebanyak 5% (100 - 95) bahawa penemuan daripada saiz sampel mereka tidak memaparkan realiti populasi sebenar secara tepat.
+}
+
+::Soal 14:: Organisasi melaksanakan Penilaian Kendiri Kawalan (Control Self-Assessment / CSA). Manakah antara berikut secara analitikal BUKAN tanggungjawab juruaudit SI dalam program CSA ini? {
+~A. Membimbing dan bertindak sebagai fasilitator dalam sesi perbincangan CSA.
+=B. Bertanggungjawab secara peribadi untuk melaksanakan proses perniagaan dan mereka bentuk kawalan dalaman bagi menggantikan pengurusan operasi.
+~C. Menilai secara bebas dan menyatukan hasil laporan CSA yang dijalankan oleh kakitangan operasi.
+~D. Mengaudit proses CSA untuk memastikan pengurusan barisan hadapan menjalankan taksiran dengan tepat.
+#### Analisis Taksonomi Bloom (Analisis): CSA adalah metodologi di mana pemilikan pemantauan kawalan dipindahkan kepada pengurusan dan pekerja di lapangan (line management). Juruaudit bertindak sebagai pemangkin atau fasilitator yang objektif. Juruaudit tidak pernah memiliki tanggungjawab operasi untuk mereka bentuk kawalan kerana ini melanggar etika kebebasan.
+}
+
+::Soal 15:: Sebuah sistem telah diprogramkan supaya mana-mana invois yang bernilai lebih daripada RM50,000 akan ditangguhkan pemprosesannya sehingga Pengurus Besar mengklik butang kelulusan logik. Berdasarkan klasifikasi fungsi, ini adalah jenis kawalan: {
+=A. Kawalan Pencegahan (Preventive Control)
+~B. Kawalan Pengesanan (Detective Control)
+~C. Kawalan Pembetulan (Corrective Control)
+~D. Kawalan Pampasan (Compensating Control)
+#### Analisis Taksonomi Bloom (Analisis): Menganalisis sifat masa operasi. Kawalan ini secara proaktif menghalang aktiviti transaksi sebelum ia dimuktamadkan di dalam lejar. Matlamatnya adalah untuk membendung penipuan atau ralat dari awal, menjadikannya kawalan fungsi pencegahan yang sangat efektif.
+}
+
+::Soal 16:: Semasa menganalisis pemfailan draf laporan audit, pihak pengurusan jabatan IT telah memberikan penjelasan bertulis berhubung komitmen mereka untuk membetulkan kekurangan kapasiti pelayan pada suku tahun akan datang. Mengikut Piawaian Audit ISACA, bahagian manakah tindakan ini harus dimuatkan di dalam laporan akhir? {
+~A. Di bahagian Ringkasan Eksekutif sebagai kriteria utama.
+~B. Di dalam Lampiran Sulit yang hanya boleh dibaca oleh juruaudit.
+=C. Dimasukkan secara jelas di bawah bahagian Maklum Balas Pengurusan (Management Response) bagi menyediakan pandangan seimbang kepada Jawatankuasa Audit.
+~D. Ia harus dikeluarkan daripada laporan kerana juruaudit bebas membuat keputusan sendiri.
+#### Analisis Taksonomi Bloom (Analisis): Piawaian pelaporan. Draf laporan dibentangkan dalam mesyuarat penutup (exit interview) supaya pihak auditee dapat mengesahkan fakta. Maklum balas pengurusan mesti didokumentasikan dalam laporan akhir untuk menunjukkan persetujuan mereka terhadap perancangan mitigasi risiko dan akauntabiliti tindakan pembetulan.
+}
+
+::Soal 17:: Objektif utama prosedur "Tindak Lanjut" (Audit Follow-up) yang dijalankan oleh juruaudit SI enam bulan selepas pelepasan laporan akhir adalah untuk menganalisis sama ada: {
+~A. Risiko audit dalam projek seterusnya telah dihapuskan.
+=B. Tindakan mitigasi atau pelan pembetulan yang dijanjikan oleh pihak pengurusan telah dilaksanakan dengan betul dan risiko material telah diturunkan ke tahap yang boleh diterima.
+~C. Untuk menyemak sama ada jabatan audit telah melepasi perbelanjaan belanjawannya.
+~D. Mencari ralat baharu pada sistem kewangan peribadi staf pengurusan.
+#### Analisis Taksonomi Bloom (Analisis): Kitaran audit tidak tamat pada penerbitan laporan. Juruaudit mempunyai kewajipan standard untuk menjadualkan pemantauan tindak lanjut bagi menilai secara bukti bebas adakah pihak pengurusan (sebagai pemilik risiko) telah berjaya menutup kelemahan (remediation) yang dikenal pasti sebelum ini.
+}
+
+::Soal 18:: Sebuah jabatan audit merancang untuk menggunakan Perisian Audit Teritlak (Generalized Audit Software / GAS). Kelebihan analitikal tertinggi menggunakan teknologi CAATs jenis ini berbanding ujian manual adalah kemampuan untuk: {
+~A. Menghapuskan keperluan dokumentasi kertas kerja juruaudit.
+~B. Menggantikan pertimbangan profesional juruaudit secara sepenuhnya menggunakan Kecerdasan Buatan.
+=C. Menguji, menyoal (query), dan memeriksa data kewangan ke atas 100% rekod populasi secara bebas, bebas daripada format struktur platform atau manipulasi pihak ketiga.
+~D. Memperbaiki kelajuan perkakasan pangkalan data organisasi.
+#### Analisis Taksonomi Bloom (Analisis): Kelebihan CAATs/GAS. Berbanding bergantung kepada sampel kecil yang rapuh, enjin pangkalan data auditor membolehkan penyedutan (extraction) log populasi penuh. Ia membolehkan carian anomali silang (seperti perbandingan ejaan nama di antara fail master pekerja dan fail vendor) secara otonomi dan pantas tanpa bantuan staf operasi IT.
+}
+
+::Soal 19:: Apabila menilai kawalan log akses dalam persekitaran Pangkalan Data Awan (Cloud Database), juruaudit mendapati format data yang dieksport oleh penyedia perkhidmatan (vendor) tidak disulitkan (unencrypted). Isu pematuhan analitikal manakah yang paling dikhuatiri semasa prosedur pengekstrakan log ini? {
+=A. Menjejaskan kerahsiaan (Confidentiality) dan rantaian penjagaan (Chain of Custody) bahan bukti audit.
+~B. Pangkalan data awan akan dijangkiti oleh virus pihak pelanggan.
+~C. Kurangnya latihan staf awan dalam menggunakan algoritma kunci awam.
+~D. Waktu mengeksport akan membebankan kapasiti rangkaian ISP.
+#### Analisis Taksonomi Bloom (Analisis): Bukti audit (terutamanya format fail mentah) yang mengandungi jejak operasi sensitif tidak boleh dipindahkan melalui ruang terbuka tanpa keselamatan. Ketiadaan penyulitan semasa penghantaran bukti mendedahkan organisasi kepada penyadapan man-in-the-middle, merosakkan kebolehpercayaan forensik bukti.
+}
+
+::Soal 20:: Ketua Pegawai Eksekutif (CEO) meminta supaya audit keselamatan rangkaian diselesaikan dalam masa dua hari kerana tekanan pihak pelabur. Juruaudit menyedari ruang lingkup kompleks ini memerlukan sekurang-kurangnya dua minggu. Berdasarkan prinsip Etika Profesional, keputusan analitikal juruaudit sepatutnya: {
+~A. Bekerja 24 jam sehari untuk memastikan hasil siap dalam dua hari walau apa jua kualitinya.
+~B. Meminta pasukan IT mengaudit diri mereka sendiri dan menyerahkan keputusannya.
+=C. Berkomunikasi mengenai pembatasan skop ini dengan jelas dan menolak kompromi kualiti yang melanggar penjagaan profesional sewajarnya (due professional care) atau memohon skop audit dikurangkan secara formal.
+~D. Menggunakan perisian audit haram untuk mempercepatkan proses.
+#### Analisis Taksonomi Bloom (Analisis): Tatakelakuan Profesional. Juruaudit tidak boleh menerima tugas jika mereka tidak mempunyai sumber, masa, atau kecekapan untuk melaksanakannya dengan kualiti yang ketat. Memenuhi tekanan tarikh akhir tanpa bukti yang mencukupi melanggar "Due Professional Care" (Penjagaan Profesional yang Wajar) dan memberikan jaminan palsu kepada pelabur.
+}
+
+::Soal 21:: Penggunaan proses Pengauditan Berterusan (Continuous Auditing) menjadi semakin relevan dalam organisasi moden. Pendekatan pengauditan automatik ini paling sesuai dan dijustifikasikan secara operasi untuk dilaksanakan pada sistem yang memiliki ciri-ciri analitikal berikut: {
+=A. Kelantangan dan jumlah transaksi harian yang sangat tinggi, risiko kritikal operasi yang besar, serta mempunyai peraturan logik pemprosesan yang stabil.
+~B. Kekerapan transaksi sangat rendah dengan intervensi manusia yang maksimum.
+~C. Sistem warisan yang hanya dijalankan setahun sekali untuk penyediaan cukai.
+~D. Sistem rangkaian yang kerap ditukar konfigurasi keselamatannya setiap minggu.
+#### Analisis Taksonomi Bloom (Analisis): Kelayakan Pengauditan Berterusan. Pelaburan membangunkan bot/skrip pengauditan automatik tidak masuk akal untuk sistem kecil. Ia direka secara khusus untuk platform pertukaran tinggi (contohnya E-Commerce atau Perbankan Teras) di mana ralat mikro boleh berganda menjadi kerugian makro jika tidak dikesan pada saat ia berlaku.
+}
+
+::Soal 22:: Juruaudit mendapati bahawa jabatan operasi memintas proses kawalan kualiti semasa memuat naik kod aplikasi baharu. Bagaimanapun, nilai impak kewangan yang direkodkan akibat pintasan ini jauh di bawah jumlah yang diperlukan untuk disenaraikan dalam Laporan Kewangan organisasi. Apakah implikasi analitikal dari segi penentuan metrik Kematerialan (Materiality)? {
+~A. Isu tersebut boleh digugurkan sepenuhnya daripada kertas kerja pengauditan.
+=B. Isu tersebut kekal material; kematerialan audit SI tidak hanya dinilai berdasarkan ambang berangka monetari, tetapi juga dinilai secara kualitatif terhadap risiko reputasi dan kawalan prosedur yang sistemik.
+~C. Isu tersebut hanya boleh dilaporkan jika ia merosakkan perisian Windows.
+~D. Juruaudit dihalang daripada membuat ulasan mengenai prosedur operasi.
+#### Analisis Taksonomi Bloom (Analisis): Konsep Kematerialan (Materiality) Kualitatif. Satu ralat koding mungkin tidak merugikan berjuta ringgit hari ini. Namun, "ketiadaan kawalan kualiti" adalah kelemahan prosedur struktural yang amat material kerana ia menunjukkan organisasi telah membuka pintu yang membolehkan ralat raksasa menembusi masa hadapan.
+}
+
+::Soal 23:: Di dalam perjanjian penyumberan luar (Outsourcing) perkhidmatan pusat panggilan pelanggan, juruaudit menyemak kontrak Service Level Agreement (SLA). Elemen perlindungan pentadbiran manakah yang mutlak mesti dianalisis wujud di dalam kontrak untuk membolehkan organisasi pelanggan mengesahkan keselamatan vendor mereka secara perundangan? {
+~A. Pendedahan rekod perubatan kakitangan vendor.
+~B. Hak vendor untuk meningkatkan bayaran secara sepihak.
+=C. Klausa Hak Untuk Mengaudit (Right-to-Audit clause) yang memberikan organisasi atau juruaudit luaran kebenaran untuk menjalankan siasatan pematuhan di premis vendor.
+~D. Salinan sandaran kata laluan eksekutif pelanggan yang diberikan kepada vendor.
+#### Analisis Taksonomi Bloom (Analisis): Pengurusan Vendor (Third-party risk). Syarikat tidak boleh menyumber luarkan tanggungjawab keselamatannya, hanya tugas operasional. Klausa "Right-to-Audit" adalah mekanisme undang-undang yang menganalisis dan menghalang vendor daripada bersembunyi di sebalik pintu tertutup sekiranya berlaku kebocoran data.
+}
+
+::Soal 24:: Dalam fasa perancangan audit untuk menganalisis pematuhan Peraturan Perlindungan Data Umum (GDPR), juruaudit menstrukturkan sebuah 'Audit Universe' (Alam Semesta Audit). Secara konsep, dokumen analitikal ini berfungsi sebagai: {
+=A. Senarai inventori komprehensif yang memetakan semua proses perniagaan, aplikasi IT, kemudahan, dan unit jabatan organisasi yang berpotensi menjadi subjek kepada pemeriksaan audit.
+~B. Rekod laporan kewangan terkumpul sejak organisasi ditubuhkan.
+~C. Kumpulan keseluruhan perisian antivirus yang dijual di pasaran.
+~D. Senarai kakitangan dalam jabatan audit dalaman sahaja.
+#### Analisis Taksonomi Bloom (Analisis): 'Audit Universe' adalah langkah sifar perancangan berstrategi. Juruaudit tidak dapat menilai risiko apa yang perlu diaudit tahun ini jika mereka tidak mempunyai pandangan helikopter (peta landskap operasi) yang menyeluruh tentang seluruh aset dan proses yang beroperasi di dalam dan luar sempadan perusahaan.
+}
+
+::Soal 25:: Juruaudit memohon pengecualian daripada pengauditan projek rantaian bekalan logistik yang diuruskan oleh rakannya. Rakannya itu memiliki syarikat luar yang sedang bertanding untuk mendapatkan tender sistem perisian logistik yang sama. Dalam Etika Audit, keengganan juruaudit untuk menyiasat projek ini dianalisis dan diwajibkan sebagai perlindungan terhadap: {
+~A. Pematuhan kepada standard penyulitan (Encryption standards).
+~B. Perlindungan daripada ancaman Penolakan Perkhidmatan Teragih (DDoS).
+=C. Ancaman Konflik Kepentingan (Conflict of Interest) dan potensi halangan Kemerdekaan/Objektiviti (Impairment of Independence / Objectivity).
+~D. Perlindungan belanjawan IT syarikat.
+#### Analisis Taksonomi Bloom (Analisis): Kod Etik ISACA dan Etika Asurans. Juruaudit mestilah bukan sahaja berdikari dari segi logik dalaman, tetapi bebas dari persepsi berat sebelah di mata pihak luar. Wujudnya hubungan kewangan atau rakan peribadi yang ketat dalam lingkungan subjek audit memusnahkan integriti kebebasan, menjadikan hasil audit dicemari secara sah.
+}
+
+// Soal 26 - 50: Domain 1 (The Process of Auditing Information Systems)
+
+::Soal 26:: Dalam mengevaluasi keandalan bukti audit (reliability of audit evidence), sumber bukti manakah di bawah ini yang secara analitis memberikan tingkat keyakinan (assurance) paling tinggi bagi auditor Sistem Informasi? {
+~A. Hasil wawancara terperinci dengan Manajer TI mengenai prosedur pencadangan harian.
+~B. Dokumen kebijakan keamanan informasi yang telah ditandatangani oleh CEO organisasi.
+=C. Log sistem yang diekstrak langsung oleh auditor dari server menggunakan perangkat lunak audit tanpa perantara administrator lokal.
+~D. Laporan bulanan kinerja sistem yang dihasilkan dan diserahkan oleh departemen operasional TI.
+#### Analisis Taksonomi Bloom (Analisis): Hierarki keandalan bukti. Bukti yang diperoleh secara langsung oleh auditor secara independen (seperti menarik log sendiri) selalu lebih dapat diandalkan daripada bukti yang diberikan, difilter, atau dibuat oleh entitas yang diaudit (seperti hasil wawancara atau laporan operasional internal) karena meminimalkan risiko manipulasi.
+}
+
+::Soal 27:: Saat mengevaluasi program *Control Self-Assessment* (CSA) yang baru diterapkan, auditor menyadari ada pergeseran tanggung jawab. Pergeseran analitis utama dalam metodologi CSA dibandingkan dengan audit tradisional adalah: {
+~A. CSA memindahkan tanggung jawab pelaporan keuangan sepenuhnya kepada auditor eksternal.
+~B. CSA menggantikan fungsi audit internal dengan perangkat lunak pemantauan otomatis.
+=C. CSA memindahkan sebagian tanggung jawab untuk memantau dan mengevaluasi kontrol internal dari auditor kepada pihak manajemen operasional (pemilik proses).
+~D. CSA mengharuskan komite pengarah TI untuk mengaudit kode sumber aplikasi secara langsung.
+#### Analisis Taksonomi Bloom (Analisis): Memahami filosofi CSA. CSA adalah instrumen pemberdayaan. Alih-alih auditor yang datang untuk mencari kelemahan, CSA memberdayakan manajer lini di lapangan (yang paling tahu proses mereka) untuk secara mandiri menganalisis, mengidentifikasi, dan melaporkan kelemahan kontrol di departemen mereka sendiri.
+}
+
+::Soal 28:: Saat melakukan pengujian substantif (substantive testing) menggunakan perangkat lunak CAATs, auditor menggunakan fungsi ekstraksi untuk mencari transaksi faktur ganda dalam database pengadaan. Jenis risiko apa yang secara langsung sedang dimitigasi oleh prosedur ini? {
+=A. Risiko Pengesanan (Detection Risk)
+~B. Risiko Semula Jadi (Inherent Risk)
+~C. Risiko Kontrol (Control Risk)
+~D. Risiko Bisnis (Business Risk)
+#### Analisis Taksonomi Bloom (Analisis): Risiko pengesanan adalah risiko bahwa auditor *gagal menemukan* salah saji material. Dengan menggunakan CAATs untuk menelusuri 100% data secara substantif (mencari faktur ganda), auditor secara analitis sedang bekerja untuk menurunkan Risiko Pengesanan ke tingkat yang paling dapat diterima.
+}
+
+::Soal 29:: Sebuah organisasi mengandalkan vendor cloud SaaS pihak ketiga. Auditor SI meminta Laporan SOC (Service Organization Control) untuk memverifikasi keamanan data. Untuk memastikan bahwa kontrol vendor telah *beroperasi secara efektif selama kurun waktu tertentu* (misalnya 6 bulan), jenis laporan analitis apa yang wajib diminta? {
+~A. Laporan SOC 1 Tipe I
+~B. Laporan SOC 2 Tipe I
+~C. Laporan SOC 3
+=D. Laporan SOC 2 Tipe II
+#### Analisis Taksonomi Bloom (Analisis): Klasifikasi laporan atestasi. Tipe I hanya melaporkan kecukupan *desain kontrol* pada satu titik waktu tertentu (point-in-time). Tipe II melaporkan desain DAN *efektivitas operasional* kontrol selama periode waktu historis. Untuk SaaS (Keamanan/Ketersediaan), SOC 2 Tipe II adalah bukti analitis mutlak.
+}
+
+::Soal 30:: Saat menggunakan sampling statistik untuk menguji persetujuan perubahan program (change management approvals), auditor menetapkan Tingkat Kesalahan yang Dapat Ditoleransi (Tolerable Error Rate) sebesar 5%. Hasil pengujian sampel menunjukkan tingkat kesalahan 7%. Keputusan analitis apa yang harus diambil oleh auditor? {
+~A. Mengubah Tingkat Kesalahan yang Dapat Ditoleransi menjadi 8% agar kontrol dianggap efektif.
+~B. Menyimpulkan bahwa kontrol manajemen perubahan beroperasi dengan sangat efektif.
+=C. Menyimpulkan bahwa kontrol tersebut tidak dapat diandalkan (inefektif) dan memperluas ruang lingkup pengujian substantif untuk menilai dampak kerusakannya.
+~D. Memecat manajer TI yang bertanggung jawab atas proses tersebut.
+#### Analisis Taksonomi Bloom (Analisis): Jika tingkat penyimpangan aktual (7%) di lapangan melebihi batas toleransi yang ditetapkan (5%), auditor secara analitis menyimpulkan bahwa kontrol tersebut cacat atau gagal. Auditor tidak boleh memanipulasi angka, melainkan harus bereaksi dengan meningkatkan pengujian substantif (karena Risiko Kontrol dinilai tinggi).
+}
+
+::Soal 31:: Dalam mengevaluasi kontrol akses logis, auditor menemukan fitur penguncian otomatis (auto-lock) setelah 15 menit tidak ada aktivitas komputer. Berdasarkan pengklasifikasian jenis kontrol, fitur ini merupakan contoh dari: {
+=A. Kontrol Preventif (Preventive Control)
+~B. Kontrol Detektif (Detective Control)
+~C. Kontrol Korektif (Corrective Control)
+~D. Kontrol Direktif (Directive Control)
+#### Analisis Taksonomi Bloom (Analisis): Memecah mekanisme kontrol. Fitur penguncian otomatis (screen saver lock) secara proaktif mencegah orang yang tidak berwenang mengakses komputer saat pengguna aslinya pergi. Karena ini *mencegah* insiden keamanan sebelum terjadi, ia dianalisis murni sebagai kontrol preventif.
+}
+
+::Soal 32:: Selama wawancara tahap perencanaan, Kepala Audit (CAE) menginstruksikan auditor untuk fokus pada area yang memiliki dampak bisnis tertinggi meskipun probabilitas kerentanannya dinilai rendah oleh manajemen TI. Pendekatan analitis ini dikenal sebagai: {
+~A. Audit Berbasis Kepatuhan (Compliance-based Auditing)
+~B. Audit Komprehensif (Comprehensive Auditing)
+=C. Audit Berbasis Risiko (Risk-based Auditing)
+~D. Audit Sistem Tradisional (Traditional Systems Auditing)
+#### Analisis Taksonomi Bloom (Analisis): Pendekatan Audit Berbasis Risiko mengalokasikan sumber daya audit yang terbatas ke area yang memiliki signifikansi ancaman (dampak) tertinggi bagi kelangsungan operasional perusahaan, memastikan upaya audit selaras secara strategis dengan pilar nilai utama manajemen.
+}
+
+::Soal 33:: Auditor SI menemukan sebuah celah kerentanan tingkat tinggi pada portal web yang sedang digunakan. Manajer TI langsung menutup celah tersebut saat auditor masih berada di lapangan (selama proses audit berlangsung). Bagaimana auditor harus melaporkan insiden ini secara etis dan analitis? {
+~A. Menghapusnya dari temuan laporan akhir karena masalahnya sudah tidak ada.
+~B. Memasukkannya ke laporan akhir tanpa menyebutkan bahwa manajemen telah memperbaikinya.
+=C. Memasukkannya ke dalam laporan sebagai temuan audit, beserta catatan verifikasi bahwa pihak manajemen telah mengambil tindakan korektif secara instan selama audit berlangsung.
+~D. Menghentikan audit karena sistem telah diubah selama proses pengujian.
+#### Analisis Taksonomi Bloom (Analisis): Bukti historis tidak bisa dihapus. Saat diuji, sistem tersebut rentan (fakta objektif). Ini harus dilaporkan agar komite audit memahami bahwa ada kegagalan proses pencegahan. Namun, agar laporan berimbang dan adil, respons tangkas dari manajemen untuk memperbaikinya juga wajib dianalisis dan dimasukkan.
+}
+
+::Soal 34:: Saat meninjau kerangka kerja tata kelola TI perusahaan, auditor menyadari ketiadaan Komite Pengarah TI (IT Steering Committee). Risiko analitis struktural terbesar dari ketiadaan komite ini adalah: {
+=A. Inisiatif dan investasi TI berisiko tidak sejajar (misaligned) dengan tujuan strategis perusahaan karena tidak ada pengawasan langsung dari manajemen eksekutif lintas fungsi.
+~B. Kegagalan langsung pada komponen perangkat keras pusat data.
+~C. Staf TI akan selalu menuntut kenaikan gaji.
+~D. Vendor pihak ketiga akan secara otomatis memutuskan kontrak.
+#### Analisis Taksonomi Bloom (Analisis): Komite Pengarah TI terdiri dari perwakilan eksekutif (TI dan Bisnis). Fungsi utamanya adalah memastikan keselarasan strategis. Tanpa mereka, TI menjadi silo (berjalan sendiri) dan investasi jutaan dolar berpotensi terbuang untuk sistem yang tidak mendukung tujuan nyata bisnis korporat.
+}
+
+::Soal 35:: Untuk menguji apakah ada karyawan fiktif di sistem penggajian, auditor SI menggabungkan file master SDM dengan master file Penggajian menggunakan *Generalized Audit Software* (GAS). Jika auditor berfokus pada efisiensi, apa syarat utama agar analisis ini berhasil? {
+~A. Kedua file tersebut harus dicetak terlebih dahulu ke dalam bentuk fisik.
+~B. Database SDM harus didekripsi secara publik.
+=C. Data pada kedua file tersebut harus ditarik dari sumber aslinya (raw data) dan memiliki format integritas struktur data yang kompetibel untuk memungkinkan operasi penggabungan (join) yang valid.
+~D. Perangkat lunak GAS harus dikonfigurasi oleh manajer departemen SDM.
+#### Analisis Taksonomi Bloom (Analisis): Prasyarat CAATs/GAS. Operasi logis pencocokan silang (seperti mencari karyawan yang digaji tetapi tidak ada di daftar SDM) mengharuskan data inputnya utuh, tidak dimanipulasi, dan berada dalam format terstandarisasi yang bisa dipetakan oleh skrip kueri data auditor.
+}
+
+::Soal 36:: Manakah dari jenis risiko audit berikut yang paling tinggi potensinya jika auditor menarik kesimpulan bahwa kontrol aplikasi berjalan efektif hanya dengan memeriksa sampel dokumen sebanyak 5 buah dari total 1.000 dokumen? {
+~A. Risiko Inheren (Inherent Risk)
+=B. Risiko Sampling (Sampling Risk / Beta Risk)
+~C. Risiko Bisnis (Business Risk)
+~D. Risiko Residual (Residual Risk)
+#### Analisis Taksonomi Bloom (Analisis): Risiko Sampling (terutama Tipe II / Beta Risk). Ini adalah risiko di mana kesimpulan yang diambil dari sampel yang sangat kecil tidak mewakili kondisi sebenarnya dari seluruh populasi. Auditor mengira sistem aman, padahal populasinya penuh dengan kesalahan.
+}
+
+::Soal 37:: Di akhir proses audit SI, auditor diwajibkan menyelenggarakan *Exit Interview* (Rapat Penutup) dengan manajemen operasional yang diaudit. Tujuan tata kelola analitis utama dari rapat penutup ini adalah untuk: {
+~A. Mempresentasikan hukuman finansial kepada manajer operasi.
+=B. Mengomunikasikan temuan awal untuk memastikan keakuratan fakta, mencegah kejutan saat laporan diterbitkan, dan mengamankan persetujuan untuk rencana tindakan perbaikan (Management Response).
+~C. Meminta kompensasi finansial untuk pekerjaan audit.
+~D. Mendesain ulang struktur basis data perusahaan.
+#### Analisis Taksonomi Bloom (Analisis): Komunikasi transparan. Rapat penutup bukan alat konfrontasi, melainkan forum analitis rekonsiliasi. Ini memberi kesempatan kepada auditee untuk mengklarifikasi kesalahpahaman fakta sebelum laporan final dikunci, menjaga objektivitas dan kualitas pelaporan komite audit.
+}
+
+::Soal 38:: Dalam prosedur Pengumpulan Bukti Forensik untuk kasus penggelapan uang internal, prinsip mutlak yang menjamin bukti digital tersebut sah dan dapat diterima di pengadilan (admissibility) adalah: {
+~A. Mencetak seluruh log ke atas kertas dan membuang hard disk asli.
+~B. Menyebarkan informasi insiden tersebut secara luas kepada karyawan lain.
+=C. Menjaga Rantai Penjagaan (Chain of Custody) tanpa celah dan membuat salinan gambar (bit-by-bit image) dari media penyimpanan asli untuk dianalisis, tanpa mengubah satu bit pun data aslinya.
+~D. Meminta pelaku mengulangi tindakan peretasannya di depan auditor.
+#### Analisis Taksonomi Bloom (Analisis): Standar bukti forensik digital. Data asli tidak boleh disentuh atau dianalisis langsung karena menyalakannya saja bisa mengubah stempel waktu (timestamp) OS, yang merusak integritas bukti di pengadilan. Analisis forensik harus selalu dilakukan pada klon/salinan *bit-stream image*.
+}
+
+::Soal 39:: Auditor SI menemukan bahwa kebijakan "Kewajiban Mengambil Cuti" (Mandatory Vacations) tidak pernah ditegakkan oleh departemen SDM untuk staf TI dengan akses tinggi. Apa risiko penipuan (fraud) analitis spesifik yang biasanya dicegah oleh kontrol direktif ini? {
+~A. Karyawan akan mengalami kelelahan mental (burnout) yang ekstrem.
+~B. Karyawan akan meminta lembur berlebihan.
+=C. Staf yang memiliki akses sensitif dapat menutupi dan memelihara aktivitas penipuan finansial (seperti skema lapping/penggelapan terstruktur) yang akan terbongkar jika pekerjaan mereka diambil alih sementara oleh staf lain.
+~D. Karyawan akan memicu serangan *Denial of Service* (DoS).
+#### Analisis Taksonomi Bloom (Analisis): Kontrol anti-fraud administratif. Cuti wajib dirancang bukan semata untuk kesejahteraan, melainkan analisis deteksi penipuan. Penipuan yang sedang berjalan (ongoing fraud) membutuhkan manipulasi sistem terus-menerus. Jika staf dipaksa cuti 2 minggu tanpa akses sistem, staf pengganti yang mengambil alih pasti akan menyadari anomali tersebut.
+}
+
+::Soal 40:: Saat mengimplementasikan metodologi Pemantauan Berkelanjutan (Continuous Monitoring), siapa yang secara analitis bertanggung jawab penuh atas pelaksanaan, pengaturan peringatan otomatis (alerts), dan tinjauan harian terhadap anomali transaksi tersebut? {
+~A. Auditor Eksternal (External Auditor)
+~B. Badan Regulasi Pemerintah (Government Regulators)
+~C. Juruaudit Sistem Informasi (IS Auditor)
+=D. Manajemen Operasional / Pemilik Proses Bisnis (Management / Process Owner)
+#### Analisis Taksonomi Bloom (Analisis): Membedakan Pemantauan vs Pengauditan. *Continuous Monitoring* adalah tugas operasional manajemen lini sehari-hari untuk memastikan proses mereka tetap dalam parameter kontrol. *Continuous Auditing* (di sisi lain) adalah tugas independen berkala yang dilakukan oleh auditor untuk menguji apakah kontrol pemantauan manajemen itu bekerja secara efektif.
+}
+
+::Soal 41:: Berdasarkan standar ISACA untuk objektivitas, situasi manakah di bawah ini yang paling berpotensi merusak (impairment) objektivitas independensi seorang auditor sistem informasi? {
+~A. Auditor merekomendasikan solusi arsitektur firewall di dalam laporan akhir.
+~B. Auditor pernah bekerja di perusahaan pesaing lima tahun yang lalu.
+=C. Auditor diminta mengaudit sistem manajemen aset yang dirancang dan diimplementasikannya sendiri ketika ia masih menjabat sebagai staf TI sembilan bulan yang lalu.
+~D. Auditor meninjau kontrol aplikasi secara ekstensif menggunakan perangkat lunak otomatis.
+#### Analisis Taksonomi Bloom (Analisis): Ancaman *Self-Review Threat*. Seseorang tidak dapat menganalisis dan mengaudit pekerjaannya sendiri dengan independen secara objektif. Jika mereka menemukan kelemahan pada sistem yang mereka bangun, mereka cenderung menutupinya. Audit memerlukan jarak setidaknya 1 tahun dari penyediaan layanan perancangan.
+}
+
+::Soal 42:: Saat menyusun Rencana Audit Tahunan (Annual Audit Plan), Direktur Audit mengkaji dokumen Enterprise Risk Register. Apa fungsi tata kelola analitis dokumen tersebut dalam perencanaan audit TI? {
+~A. Mendaftarkan seluruh staf TI yang akan dipecat.
+=B. Memberikan gambaran makro dan memetakan profil risiko kerentanan inheren terbesar yang dihadapi organisasi, yang memandu auditor ke area bisnis mana yang harus diprioritaskan untuk diaudit.
+~C. Menentukan jumlah anggaran perangkat keras yang akan dibeli tahun ini.
+~D. Mencatat seluruh perubahan kode sumber aplikasi perusahaan.
+#### Analisis Taksonomi Bloom (Analisis): Pendekatan Audit Berbasis Risiko (Risk-Based Auditing). Rencana audit tahunan tidak dibuat secara acak. Ia secara analitis didorong oleh 'Risk Register' manajemen, memastikan bahwa sumber daya audit yang mahal dikerahkan hanya untuk mengamankan area yang dapat mematikan kelangsungan perniagaan.
+}
+
+::Soal 43:: Dalam mengevaluasi tingkat kepatuhan perangkat lunak lisensi (Software Licensing), metode pengumpulan bukti audit manakah yang dinilai paling andal (reliable) secara analitis? {
+~A. Meminta staf meja bantuan (helpdesk) untuk mengisi kuesioner inventaris perangkat lunak.
+~B. Mengandalkan faktur pembelian perangkat lunak dari vendor sejak 5 tahun lalu.
+=C. Menjalankan alat pemindai penemuan jaringan terotomatisasi (network discovery tool) untuk menarik data inventaris fisik dan perangkat lunak yang diinstal aktual dari seluruh node komputer aktif.
+~D. Mempercayai pernyataan lisan manajer TI saat rapat tinjauan.
+#### Analisis Taksonomi Bloom (Analisis): Aturan pembuktian (Rules of Evidence). Bukti objektif, yang dihasilkan mesin secara langsung saat diuji (C) adalah bukti tingkat tertinggi. Faktur (B) hanya membuktikan apa yang dibeli, bukan apa yang secara ilegal diinstal pengguna. Bukti lisan/survei (A, D) rentan kebohongan dan bias.
+}
+
+::Soal 44:: Sebuah organisasi mengalami serangan *ransomware* dan memutuskan untuk tidak menonaktifkan server yang terinfeksi, melainkan membiarkan pakar forensik pihak ketiga mengambil citra *RAM (Random Access Memory)* terlebih dahulu. Praktik ini secara analitis didasarkan pada prinsip pengumpulan bukti forensik yang dikenal sebagai: {
+~A. Analisis Risiko Kuantitatif (Quantitative Risk Analysis).
+=B. Urutan Volatilitas (Order of Volatility).
+~C. Penetration Testing (Uji Penetrasi).
+~D. Pemisahan Tugas (Segregation of Duties).
+#### Analisis Taksonomi Bloom (Analisis): Prinsip forensik. Data yang paling mudah hilang (volatile) harus dikumpulkan pertama kali. Isi memori RAM, koneksi jaringan yang aktif, dan *cache* akan hilang permanen saat kabel listrik dicabut. Oleh karena itu, *Order of Volatility* mewajibkan memori utama diambil sebelum hard-disk.
+}
+
+::Soal 45:: Auditor menemukan bahwa manajer departemen tidak pernah membaca laporan log tinjauan akses pengguna (User Access Review) dan selalu langsung menandatangani persetujuannya setiap akhir bulan. Apa klasifikasi risiko material dari temuan ini? {
+=A. Kegagalan kontrol manajerial yang mengancam prinsip "Hak Akses Terkecil" (Least Privilege) dan meningkatkan risiko akses berlebih (Access Creep) untuk mantan karyawan atau karyawan yang pindah departemen.
+~B. Kegagalan infrastruktur fisik yang dapat menyebabkan kebakaran.
+~C. Kegagalan algoritma enkripsi kata sandi asimetris.
+~D. Risiko rendah karena log selalu dienkripsi di pusat data.
+#### Analisis Taksonomi Bloom (Analisis): Tinjauan akses adalah kontrol administratif kritis. Jika manajer hanya melakukan "rubber-stamping" (tanda tangan tanpa baca), kontrol ini batal. Akibatnya, pekerja yang pindah ke pemasaran mungkin masih memegang akses administrator TI mereka sebelumnya (*Privilege Creep*), memperluas permukaan ancaman peretas.
+}
+
+::Soal 46:: Saat menggunakan perangkat lunak *Generalized Audit Software* (GAS), auditor tidak diizinkan untuk menghubungkan laptop audit mereka langsung ke pangkalan data produksi (live database) untuk menarik kueri pada jam sibuk operasi bank. Analisis rasional mitigasi dari larangan teknis ini adalah: {
+~A. Perangkat lunak GAS tidak kompatibel dengan arsitektur perbankan modern.
+~B. Laptop auditor berisiko menularkan virus ke pangkalan data produksi.
+=C. Kueri ekstraksi data besar-besaran oleh CAATs dapat menghabiskan daya komputasi (CPU/Memory) server produksi secara ekstrem, menyebabkan degradasi kinerja layanan atau kelumpuhan transaksi bagi pengguna bisnis yang sah (Denial of Service).
+~D. Auditor akan tanpa sengaja menghapus kode sumber bank.
+#### Analisis Taksonomi Bloom (Analisis): Kinerja Sistem vs Pengauditan. Mengeksekusi 'Full Table Scan' pada tabel dengan miliaran baris memonopoli sumber daya server. Kebijakan tata kelola audit mewajibkan auditor menarik data melalui salinan cadangan (*backup copy* / *mirror*) atau menjalankan skrip tersebut di luar jam sibuk (off-peak hours) agar bisnis tidak lumpuh.
+}
+
+::Soal 47:: Dalam kerangka manajemen kualitas audit SI, Direktur Audit menjadwalkan program Peninjauan Sejawat (Peer Review). Tujuan analitis eksternal utama dari kontrol kualitas ini adalah untuk memastikan bahwa: {
+~A. Anggaran proyek audit tidak melebihi alokasi tahunan.
+=B. Fungsi audit internal itu sendiri mematuhi Standar Audit SI ISACA (ITAF), menjaga independensi, kompetensi tim, serta memastikan bahwa kesimpulan laporan didukung oleh bukti kerja yang sah dan memadai.
+~C. Semua auditor mendapatkan bonus akhir tahun yang sama.
+~D. Tidak ada auditor yang pindah kerja ke perusahaan pesaing.
+#### Analisis Taksonomi Bloom (Analisis): Mengaudit sang auditor (Quality Assurance). *Peer review* (sering dilakukan oleh konsultan eksternal) adalah audit tingkat meta. Ia tidak mengaudit bisnis perusahaan, melainkan mengevaluasi apakah metodologi dan kertas kerja (working papers) auditor TI organisasi telah memenuhi rigor analitis yang ditetapkan oleh kode etik ISACA.
+}
+
+::Soal 48:: Auditor sedang melakukan pengujian terperinci pada kontrol akses pintu gerbang fisik pusat data. Metode pembuktian audit apa yang secara analitis memberikan tingkat keyakinan (assurance) operasional *tertinggi* terhadap kecukupan kontrol ini? {
+~A. Membaca dengan teliti prosedur operasi standar (SOP) akses fasilitas.
+~B. Mewawancarai komandan petugas keamanan (Satpam) di lantai tersebut.
+~C. Memeriksa daftar nama karyawan yang diizinkan masuk.
+=D. Pengamatan lapangan langsung (Direct Observation) di luar pusat data untuk memastikan tidak ada *Tailgating/Piggybacking* dan mencoba mengakses ruangan tersebut menggunakan kartu yang tidak sah (Physical Testing).
+#### Analisis Taksonomi Bloom (Analisis): Aturan Triangulasi Bukti. Membaca prosedur (A) atau mewawancarai (B) hanya membuktikan bagaimana sesuatu *seharusnya* bekerja. Satu-satunya cara mengevaluasi apakah kontrol keamanan fisik *benar-benar beroperasi* setiap detiknya adalah melalui observasi rahasia atau pengujian teknis lapangan (contoh: mencoba mengekor staf lain masuk pintu).
+}
+
+::Soal 49:: Dalam dokumen *Tujuan Pengendalian* (Control Objective), dinyatakan bahwa "Hanya pengguna yang sah yang dapat memodifikasi data keuangan". Untuk memenuhi objektif analitis ini, auditor menyimpulkan bahwa organisasi harus mengimplementasikan lapisan: {
+~A. Kontrol Ketersediaan (Availability Controls).
+=B. Kontrol Akses Logis (Logical Access Controls) berbasis Peran (Role-Based Access Control / RBAC) yang terintegrasi dengan penegakan Autentikasi Multifaktor (MFA).
+~C. Kontrol Pengkondisian Udara (HVAC Controls).
+~D. Kontrol Penskalaan Otomatis Komputasi Awan (Cloud Auto-scaling Controls).
+#### Analisis Taksonomi Bloom (Analisis): Mengurai elemen CIA Triad. Otorisasi memodifikasi data menyasar pilar Integritas (Integrity). Untuk memastikan hanya pihak berwenang yang dapat mengubah pangkalan data, kontrol analitis yang paling sejalan dengan arsitekturnya adalah Manajemen Identitas (MFA) yang diikat pada batas akses berbasis pekerjaan (RBAC).
+}
+
+::Soal 50:: Manajer Operasi TI menolak menandatangani temuan Laporan Audit Akhir yang menyatakan adanya kelemahan dalam prosedur pengadaan TI. Menurut panduan resolusi analitis ISACA, bagaimana Auditor Sistem Informasi harus menyelesaikan perselisihan ini? {
+=A. Menambahkan sudut pandang atau sanggahan manajemen (Management's Disagreement/Response) ke dalam laporan akhir, dan menyerahkan laporan tersebut beserta perselisihannya kepada Komite Audit (Audit Committee) untuk evaluasi penengah.
+~B. Menggugurkan temuan tersebut dari laporan demi menjaga hubungan baik dengan auditee.
+~C. Merujuk manajer tersebut kepada pihak kepolisian untuk interogasi.
+~D. Menunda penerbitan laporan akhir hingga manajer tersebut bersedia menandatanganinya.
+#### Analisis Taksonomi Bloom (Analisis): Penyelesaian konflik pelaporan audit. Auditor mempertahankan independensi faktual. Jika manajemen operasi menolak setuju dengan temuan faktual, auditor *tidak boleh mengalah/menghapus temuan* tersebut. Prosedur profesionalnya adalah mencatat perbedaan pendapat tersebut secara gamblang dan membiarkan Komite Audit (tingkat eksekutif) yang memutus penyelesaian risikonya.
+}
+
+// Soal 51 - 75: Domain 1 (The Process of Auditing Information Systems)
+
+::Soal 51:: Zahwa sedang merencanakan audit untuk proyek pengembangan aplikasi edukasi interaktif anak berkebutuhan khusus. Pada tahap penilaian risiko (risk assessment) awal, ia mencatat bahwa pemerintah baru saja mengesahkan undang-undang perlindungan privasi data anak yang jauh lebih ketat. Secara analitis, bagaimana regulasi baru ini memengaruhi model risiko perencanaan audit organisasi? {
+~A. Menurunkan Risiko Deteksi (Detection Risk) karena sistem akan diaudit oleh pemerintah.
+=B. Meningkatkan Risiko Inheren (Inherent Risk) secara signifikan, yang mengharuskan auditor untuk memprioritaskan area kepatuhan privasi data dalam ruang lingkup audit tahun ini.
+~C. Menurunkan Risiko Kontrol (Control Risk) karena pengembang secara otomatis akan mematuhi hukum.
+~D. Menghilangkan kebutuhan untuk melakukan pengujian substantif.
+#### Analisis Taksonomi Bloom (Analisis): Risiko Inheren dipengaruhi oleh faktor eksternal (lingkungan bisnis dan regulasi) sebelum kontrol diterapkan. Perubahan hukum privasi secara analitis meningkatkan eksposur kerentanan organisasi secara default, memaksa auditor mengalihkan fokus dan sumber daya audit (risk-based approach) ke area kepatuhan tersebut.
+}
+
+::Soal 52:: Miftahul sedang melakukan pengujian kepatuhan (compliance testing) pada sistem kasir monitor ganda di sebuah toko gorden. Objektif auditnya adalah memastikan bahwa hanya penyelia yang dapat mengotorisasi pembatalan transaksi. Metode pengumpulan bukti manakah yang secara analitis memberikan tingkat keandalan (reliability) tertinggi? {
+~A. Mewawancarai penyelia toko mengenai prosedur pembatalan transaksi.
+~B. Membaca buku panduan operasional (SOP) mesin kasir.
+=C. Menarik dan menganalisis konfigurasi matriks kontrol akses pengguna (User Access Matrix) langsung dari sistem administrasi kasir menggunakan kredensial auditor.
+~D. Memeriksa tanda tangan penyelia pada struk kertas pembatalan yang dicetak bulan lalu.
+#### Analisis Taksonomi Bloom (Analisis): Hierarki keandalan bukti audit. Bukti yang diperoleh auditor secara langsung dan independen dari sistem (konfigurasi akses logis) jauh lebih andal daripada dokumen fisik yang bisa dipalsukan (struk), dokumen niat (SOP), atau pernyataan lisan (wawancara) yang mungkin tidak mencerminkan realitas kontrol yang sebenarnya.
+}
+
+::Soal 53:: Prima dan Kristof menggunakan Perangkat Lunak Audit Tergeneralisasi (Generalized Audit Software / GAS) untuk mengeksekusi pengujian substantif pada jutaan baris data demografi yang baru didigitalkan di Desa Way Nipah. Apa batasan analitis utama dari penggunaan CAATs (Computer-Assisted Audit Techniques) dalam skenario ini? {
+=A. Keabsahan hasil keluaran CAATs sangat bergantung pada keandalan dan integritas format data mentah sumber; jika data yang didigitalkan sudah rusak sejak awal, CAATs akan menghasilkan analisis yang cacat (Garbage In, Garbage Out).
+~B. CAATs hanya dapat digunakan untuk melakukan pengujian kepatuhan (compliance testing), bukan pengujian substantif.
+~C. Perangkat lunak CAATs secara otomatis akan mengubah data asli penduduk desa.
+~D. CAATs memperlambat proses audit karena harus mengevaluasi 100% populasi data dibandingkan dengan sampling manual.
+#### Analisis Taksonomi Bloom (Analisis): CAATs sangat kuat untuk memproses data bervolume raksasa secara efisien. Namun, ketergantungan utamanya adalah pada integritas input. Auditor harus menganalisis dan memvalidasi keutuhan file sumber (source data integrity) sebelum menjalankan skrip ekstraksi GAS apa pun.
+}
+
+::Soal 54:: Dalam pedoman ITAF (IT Assurance Framework) ISACA, Standar (Standards) dibedakan dari Panduan (Guidelines). Saat menghadapi situasi audit yang kompleks, bagaimana auditor secara analitis menyikapi perbedaan hierarki tata kelola ini? {
+~A. Standar dan Panduan adalah opsional dan dapat diabaikan jika auditor memiliki pengalaman lebih dari 10 tahun.
+~B. Panduan bersifat wajib, sedangkan Standar hanya memberikan contoh implementasi.
+=C. Standar memberikan persyaratan wajib yang mutlak dipatuhi (mandatory), sedangkan Panduan memberikan arahan yang disarankan tentang bagaimana menerapkan Standar tersebut, namun auditor boleh menyimpang dengan memberikan justifikasi profesional.
+~D. Panduan hanya berlaku untuk auditor eksternal, bukan auditor internal.
+#### Analisis Taksonomi Bloom (Analisis): Membedah kerangka kerja profesional ISACA. Standar mendikte "Apa yang HARUS dilakukan" (mandatory). Panduan mendikte "Bagaimana cara melakukannya" (advisory). Jika auditor menyimpang dari Standar, audit tersebut cacat secara hukum/etik. Jika menyimpang dari Panduan, itu masih dapat diterima asal didukung pertimbangan profesional yang kuat.
+}
+
+::Soal 55:: Andini sedang menyusun Piagam Audit (Audit Charter) untuk departemen audit internal yang baru dibentuk. Elemen analitis apa yang mutlak harus dimasukkan ke dalam Piagam untuk mencegah terjadinya pembatasan ruang lingkup (scope limitation) oleh manajer operasional di masa depan? {
+~A. Anggaran perjalanan tahunan untuk staf audit.
+~B. Daftar spesifik kelemahan sistem (vulnerabilities) yang akan dicari.
+=C. Otoritas tertulis yang memberikan auditor hak akses tak terbatas ke seluruh sistem informasi, catatan, personel, dan properti fisik organisasi yang relevan dengan audit.
+~D. Tenggat waktu penyelesaian spesifik untuk setiap proyek perangkat lunak.
+#### Analisis Taksonomi Bloom (Analisis): Piagam audit adalah "paspor" mandat auditor. Tanpa klausul eksplisit yang disetujui oleh tingkat Direksi/Komite Audit mengenai hak akses tak terbatas (unrestricted access), manajer TI lokal (auditee) dapat dengan mudah menolak permintaan penarikan data log, yang akan melumpuhkan fungsi audit secara keseluruhan.
+}
+
+::Soal 56:: Organisasi mengimplementasikan Pemantauan Berkelanjutan (Continuous Monitoring) pada lalu lintas jaringan pusat data. Manajer TI meminta auditor untuk mendesain dan mengonfigurasi aturan peringatan (alert rules) pada alat tersebut. Berdasarkan prinsip independensi, tindakan auditor yang benar adalah: {
+~A. Menyetujui permintaan tersebut karena auditor memiliki sertifikasi keamanan jaringan.
+=B. Menolak permintaan tersebut dan hanya berperan sebagai penasihat (advisor), karena mengonfigurasi kontrol operasional akan merusak objektivitas auditor saat mengaudit sistem yang sama di tahun berikutnya (Self-Review Threat).
+~C. Menerima tugas tersebut namun meminta tambahan kompensasi finansial.
+~D. Melakukan konfigurasi tetapi meminta manajer TI untuk menandatangani hasil kerjanya.
+#### Analisis Taksonomi Bloom (Analisis): Menganalisis ancaman terhadap objektivitas. Auditor tidak boleh memiliki tanggung jawab desain, implementasi, atau operasional (management responsibility) atas kontrol yang diauditnya. *Continuous Monitoring* adalah tugas manajemen lini. Jika auditor yang menyetel alat tersebut, auditor secara etis cacat saat harus mengevaluasi efektivitasnya.
+}
+
+::Soal 57:: Saat mengevaluasi kontrol aplikasi, auditor SI menemukan bahwa sistem pengadaan secara otomatis memblokir setiap pesanan pembelian yang tidak memiliki kode pemasok (vendor code) yang valid di pangkalan data master. Fungsi kontrol ini dianalisis sebagai: {
+=A. Kontrol Preventif (Preventive Control)
+~B. Kontrol Detektif (Detective Control)
+~C. Kontrol Kompensasi (Compensating Control)
+~D. Kontrol Administratif (Administrative Control)
+#### Analisis Taksonomi Bloom (Analisis): Mengklasifikasikan waktu eksekusi kontrol. Karena sistem secara proaktif menghentikan atau menolak transaksi kotor *sebelum* transaksi tersebut disimpan ke dalam lejar keuangan, ini merupakan kontrol pencegahan (preventive) bawaan aplikasi yang sangat efektif untuk menjaga integritas data.
+}
+
+::Soal 58:: Auditor ingin memverifikasi bahwa kebijakan "Clean Desk" (Meja Bersih dari dokumen sensitif) dipatuhi oleh staf operasional setiap kali mereka meninggalkan stasiun kerja. Teknik pengumpulan bukti analitis apa yang paling tidak dapat diandalkan (least reliable) untuk asersi ini? {
+~A. Melakukan observasi mendadak di area kerja pada jam istirahat makan siang.
+~B. Memeriksa rekaman kamera CCTV di area kerja operasional.
+=C. Mengirimkan kuesioner survei kepada seluruh staf yang menanyakan apakah mereka mematuhi kebijakan tersebut.
+~D. Berjalan di sekitar kantor setelah jam kerja normal selesai (Physical Walkthrough).
+#### Analisis Taksonomi Bloom (Analisis): Mengevaluasi kualitas bukti. Kuesioner (Inquiry/Survey) mengukur persepsi atau klaim sepihak. Staf memiliki bias pelaporan mandiri (self-reporting bias) untuk selalu menjawab "Ya" agar tidak dihukum. Untuk membuktikan perilaku fisik nyata, inspeksi/observasi independen tanpa pemberitahuan adalah bukti terkuat.
+}
+
+::Soal 59:: Tim audit menggunakan *Discovery Sampling* (Persampelan Penemuan) untuk mencari indikasi penipuan pengabaian faktur. Mereka menetapkan tingkat kesalahan yang diharapkan (expected error rate) sebesar 0%. Jika mereka menemukan satu saja faktur bodong di tengah pengujian sampel, keputusan analitis prosedural yang paling tepat adalah: {
+~A. Mengabaikan faktur tersebut karena satu kesalahan tidak material.
+~B. Meminta maaf kepada auditee karena perangkat lunak audit mungkin salah.
+=C. Menghentikan proses sampling saat itu juga, karena penemuan satu penyimpangan membuktikan kontrol telah gagal, lalu memperluas pengujian menjadi investigasi substantif penuh.
+~D. Mengganti sampel faktur tersebut dengan faktur lain yang valid agar pengujian bisa dilanjutkan.
+#### Analisis Taksonomi Bloom (Analisis): *Discovery Sampling* digunakan ketika auditor mengharapkan kepatuhan 100% (nol penipuan/fatal error). Menemukan satu anomali secara analitis langsung membatalkan hipotesis bahwa kontrol beroperasi efektif. Auditor tidak melanjutkan sampling, tetapi langsung beralih ke mode investigasi menyeluruh (100% populasi atau forensik).
+}
+
+::Soal 60:: Dalam tahap analisis risiko untuk Rencana Audit Tahunan (Annual Audit Plan), Direktur Audit menilai sebuah sistem memiliki probabilitas ancaman (Likelihood) yang rendah, tetapi memiliki potensi dampak kerusakan (Impact) yang menghancurkan jika berhasil dieksploitasi. Pendekatan perlakuan tata kelola audit atas sistem ini adalah: {
+=A. Sistem tersebut harus dimasukkan ke dalam ruang lingkup pengujian audit karena potensi dampak materialnya sangat ekstrem bagi kelangsungan bisnis.
+~B. Sistem tersebut dikeluarkan dari ruang lingkup audit karena kemungkinan terjadinya (probabilitas) sangat kecil.
+~C. Sistem tersebut hanya perlu diaudit oleh petugas keamanan internal, bukan oleh auditor SI.
+~D. Menunda audit sistem ini sampai ancaman benar-benar terjadi.
+#### Analisis Taksonomi Bloom (Analisis): Matriks Risiko = Probabilitas x Dampak. Meskipun kejadiannya langka (Likelihood rendah), jika dampaknya adalah kebangkrutan atau keruntuhan sistem inti (Impact sangat tinggi), tingkat Risiko Inheren secara keseluruhan dinilai Tinggi. Pendekatan berbasis risiko mewajibkan auditor memprioritaskan area berdampak masif ini.
+}
+
+::Soal 61:: Auditor SI mendeteksi adanya *backdoor* tak berdokumen di sistem e-commerce yang memungkinkan administrator melewati otentikasi. Saat dikonfirmasi, manajer TI menyatakan bahwa *backdoor* itu dipasang secara sengaja untuk mempercepat perbaikan darurat saat sistem lumpuh, dan menolak untuk menghapusnya. Apa tindakan analitis selanjutnya dari auditor? {
+~A. Mengakhiri rapat dan menutup temuan karena manajer telah menerima risikonya.
+~B. Meminta bagian SDM untuk memecat manajer TI.
+=C. Mendokumentasikan eksposur kerentanan kritis tersebut dalam laporan akhir, beserta penolakan manajemen untuk memitigasinya, lalu mengeskalasikan masalah ini ke Komite Audit / Dewan Direksi.
+~D. Menghapus *backdoor* tersebut sendiri menggunakan hak akses auditor.
+#### Analisis Taksonomi Bloom (Analisis): Auditor tidak memiliki wewenang eksekutif untuk memaksa perbaikan (atau memecat/mengubah sistem). Jika manajemen level menengah menerima risiko yang berpotensi menghancurkan perusahaan, auditor harus menganalisis bahwa risiko ini melampaui "Risk Appetite" organisasi dan mengeskalasikannya ke otoritas tertinggi (Eskalasi Laporan).
+}
+
+::Soal 62:: Ketika mengaudit siklus pengembangan sistem, auditor memeriksa dokumentasi persetujuan pengguna (User Sign-off) pada fase *User Acceptance Testing* (UAT). Apa tujuan asurans analitis utama dari verifikasi ini? {
+=A. Memastikan bahwa pemilik proses bisnis secara formal memvalidasi bahwa sistem telah beroperasi sesuai kebutuhan fungsional mereka dan siap menanggung risiko untuk dipindahkan ke lingkungan produksi.
+~B. Memastikan bahwa perangkat lunak bebas dari semua kesalahan sintaks kode.
+~C. Memastikan bahwa vendor eksternal akan dibayar penuh.
+~D. Memastikan bahwa tidak ada lagi pengujian yang diperlukan seumur hidup aplikasi tersebut.
+#### Analisis Taksonomi Bloom (Analisis): *Sign-off* adalah kontrol akuntabilitas (Governance Control). Ini merupakan momen transisi tanggung jawab analitis dari tim pengembang TI kepada pemilik bisnis. Dengan menandatangani, bisnis mendeklarasikan bahwa mereka telah menguji alat tersebut dan alat itu secara fungsional memenuhi tujuan komersial mereka.
+}
+
+::Soal 63:: Untuk mengevaluasi kelemahan keamanan jaringan secara objektif, auditor sering menggunakan hasil pemindaian kerentanan (Vulnerability Scanning). Kelemahan analitis utama dari mengandalkan pemindai terotomatisasi ini sebagai bukti tunggal adalah: {
+~A. Pemindai kerentanan biasanya merusak sistem operasi server.
+~B. Pemindai memerlukan persetujuan pemerintah sebelum digunakan.
+=C. Alat otomatis rentan menghasilkan *False Positives* (positif palsu) yang tinggi dan tidak dapat mengevaluasi kelemahan logika bisnis atau efektivitas kontrol administratif.
+~D. Pemindai hanya dapat beroperasi pada sistem operasi sumber terbuka.
+#### Analisis Taksonomi Bloom (Analisis): Batasan alat. Pemindai hanya mencocokkan pola versi OS dengan basis data kerentanan yang diketahui (signature-based). Ia akan melaporkan kerentanan "X" meskipun portnya secara fisik sudah diblokir (False Positive). Bukti ini tidak definitif dan harus selalu dianalisis silang dengan verifikasi manual oleh auditor (penetration testing).
+}
+
+::Soal 64:: Di awal penugasan audit, auditor menyusun *Engagement Letter* (Surat Perikatan). Dokumen ini harus dikirimkan dan disetujui oleh manajemen auditee. Apa fungsi tata kelola analitis dari dokumen operasional ini? {
+~A. Menentukan nama staf TI yang akan dipecat jika audit gagal.
+=B. Mengomunikasikan secara formal tujuan, ruang lingkup (scope), batasan, metodologi pengujian, dan ekspektasi jadwal penyelesaian pelaporan antara tim audit dan entitas yang diaudit (mencegah *scope creep*).
+~C. Memberikan kewenangan penuh kepada auditor untuk mengubah konfigurasi basis data.
+~D. Menyalin seluruh isi dari *Audit Charter*.
+#### Analisis Taksonomi Bloom (Analisis): Jika *Audit Charter* adalah dokumen permanen departemen, *Engagement Letter* adalah "kontrak proyek" jangka pendek untuk satu siklus audit tertentu. Ini menganalisis manajemen harapan (expectation management) agar auditee tahu secara pasti apa yang akan diperiksa minggu ini dan apa yang tidak (batas yurisdiksi).
+}
+
+::Soal 65:: Selama pekerjaan lapangan (fieldwork), auditor mengamati staf Helpdesk dalam menangani panggilan telepon masuk terkait penyetelan ulang kata sandi. Pengamatan ini secara analitis rentan terhadap distorsi pembuktian yang dikenal sebagai efek Hawthorne (Hawthorne Effect). Fenomena ini merujuk pada: {
+=A. Pekerja cenderung mengubah (meningkatkan) perilaku mereka dan mematuhi prosedur secara sempurna hanya karena mereka sadar bahwa mereka sedang diamati oleh auditor.
+~B. Peralatan elektronik cenderung beroperasi lebih cepat jika diaudit pada siang hari.
+~C. Auditor kehilangan objektivitas setelah berbicara terlalu lama dengan auditee.
+~D. Data yang dikirim melalui jaringan nirkabel akan terdistorsi oleh sinyal telepon.
+#### Analisis Taksonomi Bloom (Analisis): *Observation* adalah metode pengumpulan bukti yang baik, tetapi analisis kualitas bukti menuntut auditor memahami kelemahannya. Efek Hawthorne mendistorsi realitas kontrol, mengharuskan auditor mencari bukti tambahan berupa rekaman historis (log tiket masa lalu) untuk memvalidasi apakah kinerja sempurna itu konsisten atau hanya "akting" sementara.
+}
+
+::Soal 66:: Dalam audit terintegrasi (Integrated Audit), seorang auditor finansial dan auditor sistem informasi bekerja dalam satu tim yang sama untuk menguji modul penggajian ERP. Pendekatan analitis ini dianggap sangat bernilai bagi organisasi karena: {
+~A. Mengurangi separuh gaji auditor yang terlibat.
+~B. Auditor finansial dapat diajari cara melakukan pemrograman (coding).
+=C. Menggabungkan pengujian kontrol proses bisnis manual dengan kontrol terotomatisasi (IT General Controls) untuk memberikan satu opini risiko yang komprehensif dan efisien tanpa tumpang tindih pengujian.
+~D. Memastikan departemen SDM tidak terlibat sama sekali dalam proses audit.
+#### Analisis Taksonomi Bloom (Analisis): Bisnis modern tidak memisahkan proses manual dan mesin. Mengaudit keuangan tanpa mengaudit sistem yang memprosesnya menghasilkan opini yang pincang. Audit terintegrasi menganalisis proses secara menyeluruh (End-to-End), menilai keandalan logika aplikasi TI dan kewajaran angka keuangan pelaporan secara holistik.
+}
+
+::Soal 67:: Jika sebuah organisasi menerapkan praktik *Control Self-Assessment* (CSA) dengan fasilitator lokakarya, apa peran analitis utama fasilitator tersebut dalam memastikan efektivitas CSA? {
+~A. Merancang struktur pangkalan data baru.
+~B. Memberikan opini wajar tanpa pengecualian terhadap laporan keuangan.
+=C. Memandu proses penilaian, mendorong partisipasi objektif dari staf operasional, mengelola dinamika kelompok, dan memastikan bahwa metodologi penilaian risiko diikuti secara konsisten.
+~D. Menerapkan sanksi pemotongan gaji bagi staf yang melaporkan kelemahan.
+#### Analisis Taksonomi Bloom (Analisis): Menganalisis peran fasilitator (sering kali auditor). Dalam lokakarya CSA, staf lini mengidentifikasi risiko mereka sendiri. Peran fasilitator bukanlah menjadi wasit atau polisi, melainkan "katalisator" yang memandu perbincangan agar tetap di jalur, netral, dan menghasilkan peta risiko yang terstruktur tanpa memihak.
+}
+
+::Soal 68:: Manajemen TI menyediakan laporan yang menyatakan bahwa 100% karyawan telah menyelesaikan pelatihan kesadaran keamanan siber (Security Awareness Training) sesuai kebijakan. Prosedur audit substantif analitis manakah yang *paling tepat* untuk memvalidasi keefektifan operasi (Operating Effectiveness) kontrol tersebut? {
+~A. Mengkonfirmasi kembali jumlah nama dalam laporan tersebut.
+~B. Mewawancarai pembuat laporan untuk memastikan keakuratannya.
+=C. Melaksanakan simulasi serangan rekayasa sosial rahasia (seperti kampanye *Phishing* buatan auditor) ke sejumlah karyawan untuk melihat berapa banyak yang masih gagal mendeteksi penipuan.
+~D. Meninjau faktur pembayaran dari vendor yang menyelenggarakan platform pelatihan.
+#### Analisis Taksonomi Bloom (Analisis): Membedakan desain vs efektivitas. Laporan daftar hadir (100% lulus) hanya membuktikan bahwa "Pelatihan dilaksanakan" (Desain). Itu tidak membuktikan bahwa "Otak karyawan telah berubah dan mereka menjadi waspada" (Efektivitas Operasi). Menguji perilaku dunia nyata melalui simulasi *Phishing* memberikan asurans keandalan kontrol yang sesungguhnya.
+}
+
+::Soal 69:: Auditor menggunakan metode *Variable Sampling* untuk mengevaluasi saldo persediaan barang fisik di dalam sistem manajemen gudang. Pemilihan metode persampelan statistik analitis ini paling relevan digunakan apabila tujuan auditor adalah untuk: {
+=A. Menentukan estimasi nilai moneter absolut dari kesalahan atau memvalidasi ketepatan total nilai saldo dalam suatu populasi (misalnya: mencari nilai Rupiah penyimpangan).
+~B. Menentukan tingkat persentase kesalahan (Error Rate) kejadian yang melanggar prosedur persetujuan.
+~C. Menemukan setidaknya satu kejadian penipuan (Fraud) yang disengaja.
+~D. Menilai warna kemasan barang di dalam gudang.
+#### Analisis Taksonomi Bloom (Analisis): *Variable Sampling* (Persampelan Pembolehubah) berkaitan dengan "Seberapa banyak/Berapa nilai Rupiahnya?" (Substantive Testing/Angka). Sebaliknya, *Attribute Sampling* berkaitan dengan "Berapa banyak kejadiannya/Apakah ada tanda tangan?" (Compliance Testing/Sifat Kualitatif).
+}
+
+::Soal 70:: Dalam mengeksekusi kerangka kerja tata kelola audit, Kepala Audit Internal (CAE) mengutamakan kepatuhan pada standar ISACA ITAF. Standar ini mensyaratkan prinsip *Due Professional Care* (Penjagaan Profesional yang Wajar). Secara analitis, apakah implikasi hukum dan profesional dari prinsip ini? {
+~A. Menjamin 100% bahwa tidak ada penipuan (fraud) yang akan pernah terjadi di perusahaan.
+~B. Auditor memiliki kekebalan hukum penuh dari pengadilan dalam situasi apa pun.
+=C. Auditor diharapkan melaksanakan tugasnya dengan kompetensi, ketelitian, skeptisisme profesional, dan mengumpulkan bukti yang memadai layaknya yang akan dilakukan oleh profesional setara dalam situasi yang sama (melindungi auditor dari tuduhan kelalaian/negligence).
+~D. Auditor diwajibkan menggunakan seluruh anggaran perjalanannya setiap tahun.
+#### Analisis Taksonomi Bloom (Analisis): *Due Care* adalah tameng profesional. Auditor tidak memberi jaminan absolut (Absolute Assurance) terhadap keberadaan penipuan. Jika kemudian terungkap penipuan material, auditor tidak bersalah selama mereka bisa membuktikan (lewat kertas kerja) bahwa mereka telah menerapkan pengujian yang wajar dan teliti sesuai standar industri.
+}
+
+::Soal 71:: Auditor SI meninjau prosedur pengumpulan log di sistem ERP. Log diatur agar disimpan selama 30 hari sebelum ditimpa (overwritten) karena masalah kapasitas disk lokal. Dari sudut pandang asurans analitis, kelemahan mendasar dari arsitektur penyimpanan ini adalah: {
+~A. 30 hari adalah waktu yang terlalu lama dan membebani server ERP.
+=B. Ketiadaan pengiriman log secara waktu nyata (real-time) ke server agregator eksternal terpusat (seperti SIEM) menyebabkan log rentan dimanipulasi/dihapus oleh peretas yang mengambil alih server lokal tersebut.
+~C. Log berisiko dikompresi menjadi format yang tidak dapat dibaca manusia.
+~D. Data ERP akan menjadi sumber terbuka (open-source).
+#### Analisis Taksonomi Bloom (Analisis): Keandalan jejak audit. Log keamanan tidak boleh disimpan di tempat perampokan terjadi. Jika penyerang mendapat akses 'root' ke server ERP, hal pertama yang mereka lakukan adalah menghapus log tersebut. Menganalisis ketahanan bukti: Log harus diekspor seketika ke fasilitas Write-Once-Read-Many (WORM) log sentral yang terpisah (seperti SIEM syslog).
+}
+
+::Soal 72:: Sebelum mempublikasikan laporan audit akhir ke Dewan Direksi, Kepala Audit menyebarkan draf laporan (Draft Report) kepada manajemen operasional yang telah diaudit. Tanggapan analitis apa yang diharapkan dari pihak manajemen dalam fase ini? {
+~A. Menentukan format dan jenis huruf yang digunakan dalam pencetakan laporan.
+~B. Menghapus semua temuan yang menunjukkan kelemahan departemen mereka.
+=C. Memverifikasi keakuratan fakta kondisi yang dilaporkan (memastikan tidak ada salah paham teknis) dan menyusun *Rencana Tindakan Korektif* beserta tenggat waktu perbaikannya.
+~D. Menyetujui kenaikan anggaran tahunan bagi tim audit internal.
+#### Analisis Taksonomi Bloom (Analisis): Laporan audit bukanlah elemen serangan mendadak (No Surprises Policy). Seringkali auditor salah menafsirkan konfigurasi karena keterbatasan waktu. Draf memberi peluang auditee untuk membantah dengan fakta baru, dan lebih penting lagi, memberikan ruang untuk mencantumkan komitmen rencana perbaikan mitigasi (Management Response).
+}
+
+::Soal 73:: Dalam perencanaan prosedur Analisis Data menggunakan peranti lunak CAATs, langkah pertama sebelum kueri dieksekusi adalah menetapkan integritas data sumber. Langkah analitis kontrol validasi manakah yang paling penting dilakukan saat menerima *file dump* dari pengelola basis data? {
+~A. Menyimpan *file dump* ke dalam *flashdisk* pribadi auditor.
+=B. Mengimpor data tersebut ke perangkat lunak audit, menghitung *Control Totals* (jumlah baris/nilai saldo agregat), dan membandingkannya dengan laporan produksi asli sistem (seperti buku besar) untuk membuktikan bahwa tidak ada data yang difilter atau hilang.
+~C. Menghapus kolom yang tidak relevan secara manual menggunakan Microsoft Excel.
+~D. Mengirimkan salinan data tersebut ke auditor eksternal melalui email terbuka.
+#### Analisis Taksonomi Bloom (Analisis): Validasi Kelengkapan (Completeness). Jika administrator TI tidak jujur, mereka bisa menghapus baris transaksi curang sebelum memberikan file "dump" ke auditor. Menjalankan *Control Totals* pada file yang diterima dan mencocokkannya dengan buku besar resmi menganalisis dan menjamin bahwa data yang akan diaudit adalah 100% lengkap dan utuh.
+}
+
+::Soal 74:: Auditor mengidentifikasi celah keamanan kritis pada portal pembayaran pelanggan. Karena anggaran departemen TI telah habis, manajer TI memutuskan untuk menunda perbaikan (patching) celah tersebut hingga tahun depan. Peran analitis tata kelola lanjutan dari auditor adalah: {
+~A. Mewajibkan staf audit TI menambal kerentanan tersebut sendiri pada malam hari.
+~B. Menghentikan sementara operasi portal pembayaran tersebut dengan mencabut kabel jaringan.
+=C. Mengomunikasikan tingkat sisa risiko (Residual Risk) yang muncul dari penundaan ini kepada pimpinan eksekutif dan memastikan bahwa manajemen puncak secara sadar menerima profil risiko tersebut secara formal.
+~D. Membiarkan masalah tersebut karena risiko adalah urusan operasional murni.
+#### Analisis Taksonomi Bloom (Analisis): Eskalasi "Risk Acceptance". Auditor bukan pemegang keputusan bisnis. Jika operasi memutuskan menerima risiko karena kendala sumber daya, auditor hanya memiliki wewenang untuk memastikan risiko tersebut dianalisis dengan benar dan diterima oleh tingkat wewenang yang sesuai dengan dampaknya (misalnya Direktur/CEO, bukan sekadar manajer tingkat menengah).
+}
+
+::Soal 75:: Sebuah organisasi merencanakan perpindahan dari sistem pemrosesan transaksi manual yang di atas kertas menuju sistem antarmuka terpusat (ERP). Berdasarkan metodologi Audit Berbasis Risiko, perubahan teknologi analitis ini menyebabkan dampak berupa: {
+=A. Menurunkan porsi pengujian substantif dengan ukuran sampel yang besar, dan meningkatkan ketergantungan pada pengujian kepatuhan atas Pengendalian Umum TI (IT General Controls) serta kontrol otomatis bawaan sistem.
+~B. Memastikan bahwa tidak ada lagi risiko penipuan finansial dalam perusahaan.
+~C. Membebaskan auditor dari keharusan menyusun Kertas Kerja (Working Papers).
+~D. Menggeser kewenangan persetujuan keuangan dari direksi kepada mesin.
+#### Analisis Taksonomi Bloom (Analisis): Metodologi asurans. Sistem komputer bekerja secara deterministik (jika rumusnya benar, ia akan memproses 1 juta transaksi dengan benar). Oleh karena itu, auditor secara analitis beralih dari menguji ribuan angka (Substantive) ke menguji stabilitas kode dan keamanan perubahannya (ITGC/Compliance); jika ITGC kuat, sistem diyakini menghasilkan angka yang benar.
+}
+
+// Soal 51 - 75: Domain 1 (The Process of Auditing Information Systems)
+
+::Soal 51:: Zahwa sedang merencanakan audit untuk proyek pengembangan aplikasi edukasi interaktif anak berkebutuhan khusus. Pada tahap penilaian risiko (risk assessment) awal, ia mencatat bahwa pemerintah baru saja mengesahkan undang-undang perlindungan privasi data anak yang jauh lebih ketat. Secara analitis, bagaimana regulasi baru ini memengaruhi model risiko perencanaan audit organisasi? {
+~A. Menurunkan Risiko Deteksi (Detection Risk) karena sistem akan diaudit oleh pemerintah.
+=B. Meningkatkan Risiko Inheren (Inherent Risk) secara signifikan, yang mengharuskan auditor untuk memprioritaskan area kepatuhan privasi data dalam ruang lingkup audit tahun ini.
+~C. Menurunkan Risiko Kontrol (Control Risk) karena pengembang secara otomatis akan mematuhi hukum.
+~D. Menghilangkan kebutuhan untuk melakukan pengujian substantif.
+#### Analisis Taksonomi Bloom (Analisis): Risiko Inheren dipengaruhi oleh faktor eksternal (lingkungan bisnis dan regulasi) sebelum kontrol diterapkan. Perubahan hukum privasi secara analitis meningkatkan eksposur kerentanan organisasi secara default, memaksa auditor mengalihkan fokus dan sumber daya audit (risk-based approach) ke area kepatuhan tersebut.
+}
+
+::Soal 52:: Miftahul sedang melakukan pengujian kepatuhan (compliance testing) pada sistem kasir monitor ganda di sebuah toko gorden. Objektif auditnya adalah memastikan bahwa hanya penyelia yang dapat mengotorisasi pembatalan transaksi. Metode pengumpulan bukti manakah yang secara analitis memberikan tingkat keandalan (reliability) tertinggi? {
+~A. Mewawancarai penyelia toko mengenai prosedur pembatalan transaksi.
+~B. Membaca buku panduan operasional (SOP) mesin kasir.
+=C. Menarik dan menganalisis konfigurasi matriks kontrol akses pengguna (User Access Matrix) langsung dari sistem administrasi kasir menggunakan kredensial auditor.
+~D. Memeriksa tanda tangan penyelia pada struk kertas pembatalan yang dicetak bulan lalu.
+#### Analisis Taksonomi Bloom (Analisis): Hierarki keandalan bukti audit. Bukti yang diperoleh auditor secara langsung dan independen dari sistem (konfigurasi akses logis) jauh lebih andal daripada dokumen fisik yang bisa dipalsukan (struk), dokumen niat (SOP), atau pernyataan lisan (wawancara) yang mungkin tidak mencerminkan realitas kontrol yang sebenarnya.
+}
+
+::Soal 53:: Prima dan Kristof menggunakan Perangkat Lunak Audit Tergeneralisasi (Generalized Audit Software / GAS) untuk mengeksekusi pengujian substantif pada jutaan baris data demografi yang baru didigitalkan di Desa Way Nipah. Apa batasan analitis utama dari penggunaan CAATs (Computer-Assisted Audit Techniques) dalam skenario ini? {
+=A. Keabsahan hasil keluaran CAATs sangat bergantung pada keandalan dan integritas format data mentah sumber; jika data yang didigitalkan sudah rusak sejak awal, CAATs akan menghasilkan analisis yang cacat (Garbage In, Garbage Out).
+~B. CAATs hanya dapat digunakan untuk melakukan pengujian kepatuhan (compliance testing), bukan pengujian substantif.
+~C. Perangkat lunak CAATs secara otomatis akan mengubah data asli penduduk desa.
+~D. CAATs memperlambat proses audit karena harus mengevaluasi 100% populasi data dibandingkan dengan sampling manual.
+#### Analisis Taksonomi Bloom (Analisis): CAATs sangat kuat untuk memproses data bervolume raksasa secara efisien. Namun, ketergantungan utamanya adalah pada integritas input. Auditor harus menganalisis dan memvalidasi keutuhan file sumber (source data integrity) sebelum menjalankan skrip ekstraksi GAS apa pun.
+}
+
+::Soal 54:: Dalam pedoman ITAF (IT Assurance Framework) ISACA, Standar (Standards) dibedakan dari Panduan (Guidelines). Saat menghadapi situasi audit yang kompleks, bagaimana auditor secara analitis menyikapi perbedaan hierarki tata kelola ini? {
+~A. Standar dan Panduan adalah opsional dan dapat diabaikan jika auditor memiliki pengalaman lebih dari 10 tahun.
+~B. Panduan bersifat wajib, sedangkan Standar hanya memberikan contoh implementasi.
+=C. Standar memberikan persyaratan wajib yang mutlak dipatuhi (mandatory), sedangkan Panduan memberikan arahan yang disarankan tentang bagaimana menerapkan Standar tersebut, namun auditor boleh menyimpang dengan memberikan justifikasi profesional.
+~D. Panduan hanya berlaku untuk auditor eksternal, bukan auditor internal.
+#### Analisis Taksonomi Bloom (Analisis): Membedah kerangka kerja profesional ISACA. Standar mendikte "Apa yang HARUS dilakukan" (mandatory). Panduan mendikte "Bagaimana cara melakukannya" (advisory). Jika auditor menyimpang dari Standar, audit tersebut cacat secara hukum/etik. Jika menyimpang dari Panduan, itu masih dapat diterima asal didukung pertimbangan profesional yang kuat.
+}
+
+::Soal 55:: Andini sedang menyusun Piagam Audit (Audit Charter) untuk departemen audit internal yang baru dibentuk. Elemen analitis apa yang mutlak harus dimasukkan ke dalam Piagam untuk mencegah terjadinya pembatasan ruang lingkup (scope limitation) oleh manajer operasional di masa depan? {
+~A. Anggaran perjalanan tahunan untuk staf audit.
+~B. Daftar spesifik kelemahan sistem (vulnerabilities) yang akan dicari.
+=C. Otoritas tertulis yang memberikan auditor hak akses tak terbatas ke seluruh sistem informasi, catatan, personel, dan properti fisik organisasi yang relevan dengan audit.
+~D. Tenggat waktu penyelesaian spesifik untuk setiap proyek perangkat lunak.
+#### Analisis Taksonomi Bloom (Analisis): Piagam audit adalah "paspor" mandat auditor. Tanpa klausul eksplisit yang disetujui oleh tingkat Direksi/Komite Audit mengenai hak akses tak terbatas (unrestricted access), manajer TI lokal (auditee) dapat dengan mudah menolak permintaan penarikan data log, yang akan melumpuhkan fungsi audit secara keseluruhan.
+}
+
+::Soal 56:: Organisasi mengimplementasikan Pemantauan Berkelanjutan (Continuous Monitoring) pada lalu lintas jaringan pusat data. Manajer TI meminta auditor untuk mendesain dan mengonfigurasi aturan peringatan (alert rules) pada alat tersebut. Berdasarkan prinsip independensi, tindakan auditor yang benar adalah: {
+~A. Menyetujui permintaan tersebut karena auditor memiliki sertifikasi keamanan jaringan.
+=B. Menolak permintaan tersebut dan hanya berperan sebagai penasihat (advisor), karena mengonfigurasi kontrol operasional akan merusak objektivitas auditor saat mengaudit sistem yang sama di tahun berikutnya (Self-Review Threat).
+~C. Menerima tugas tersebut namun meminta tambahan kompensasi finansial.
+~D. Melakukan konfigurasi tetapi meminta manajer TI untuk menandatangani hasil kerjanya.
+#### Analisis Taksonomi Bloom (Analisis): Menganalisis ancaman terhadap objektivitas. Auditor tidak boleh memiliki tanggung jawab desain, implementasi, atau operasional (management responsibility) atas kontrol yang diauditnya. *Continuous Monitoring* adalah tugas manajemen lini. Jika auditor yang menyetel alat tersebut, auditor secara etis cacat saat harus mengevaluasi efektivitasnya.
+}
+
+::Soal 57:: Saat mengevaluasi kontrol aplikasi, auditor SI menemukan bahwa sistem pengadaan secara otomatis memblokir setiap pesanan pembelian yang tidak memiliki kode pemasok (vendor code) yang valid di pangkalan data master. Fungsi kontrol ini dianalisis sebagai: {
+=A. Kontrol Preventif (Preventive Control)
+~B. Kontrol Detektif (Detective Control)
+~C. Kontrol Kompensasi (Compensating Control)
+~D. Kontrol Administratif (Administrative Control)
+#### Analisis Taksonomi Bloom (Analisis): Mengklasifikasikan waktu eksekusi kontrol. Karena sistem secara proaktif menghentikan atau menolak transaksi kotor *sebelum* transaksi tersebut disimpan ke dalam lejar keuangan, ini merupakan kontrol pencegahan (preventive) bawaan aplikasi yang sangat efektif untuk menjaga integritas data.
+}
+
+::Soal 58:: Auditor ingin memverifikasi bahwa kebijakan "Clean Desk" (Meja Bersih dari dokumen sensitif) dipatuhi oleh staf operasional setiap kali mereka meninggalkan stasiun kerja. Teknik pengumpulan bukti analitis apa yang paling tidak dapat diandalkan (least reliable) untuk asersi ini? {
+~A. Melakukan observasi mendadak di area kerja pada jam istirahat makan siang.
+~B. Memeriksa rekaman kamera CCTV di area kerja operasional.
+=C. Mengirimkan kuesioner survei kepada seluruh staf yang menanyakan apakah mereka mematuhi kebijakan tersebut.
+~D. Berjalan di sekitar kantor setelah jam kerja normal selesai (Physical Walkthrough).
+#### Analisis Taksonomi Bloom (Analisis): Mengevaluasi kualitas bukti. Kuesioner (Inquiry/Survey) mengukur persepsi atau klaim sepihak. Staf memiliki bias pelaporan mandiri (self-reporting bias) untuk selalu menjawab "Ya" agar tidak dihukum. Untuk membuktikan perilaku fisik nyata, inspeksi/observasi independen tanpa pemberitahuan adalah bukti terkuat.
+}
+
+::Soal 59:: Tim audit menggunakan *Discovery Sampling* (Persampelan Penemuan) untuk mencari indikasi penipuan pengabaian faktur. Mereka menetapkan tingkat kesalahan yang diharapkan (expected error rate) sebesar 0%. Jika mereka menemukan satu saja faktur bodong di tengah pengujian sampel, keputusan analitis prosedural yang paling tepat adalah: {
+~A. Mengabaikan faktur tersebut karena satu kesalahan tidak material.
+~B. Meminta maaf kepada auditee karena perangkat lunak audit mungkin salah.
+=C. Menghentikan proses sampling saat itu juga, karena penemuan satu penyimpangan membuktikan kontrol telah gagal, lalu memperluas pengujian menjadi investigasi substantif penuh.
+~D. Mengganti sampel faktur tersebut dengan faktur lain yang valid agar pengujian bisa dilanjutkan.
+#### Analisis Taksonomi Bloom (Analisis): *Discovery Sampling* digunakan ketika auditor mengharapkan kepatuhan 100% (nol penipuan/fatal error). Menemukan satu anomali secara analitis langsung membatalkan hipotesis bahwa kontrol beroperasi efektif. Auditor tidak melanjutkan sampling, tetapi langsung beralih ke mode investigasi menyeluruh (100% populasi atau forensik).
+}
+
+::Soal 60:: Dalam tahap analisis risiko untuk Rencana Audit Tahunan (Annual Audit Plan), Direktur Audit menilai sebuah sistem memiliki probabilitas ancaman (Likelihood) yang rendah, tetapi memiliki potensi dampak kerusakan (Impact) yang menghancurkan jika berhasil dieksploitasi. Pendekatan perlakuan tata kelola audit atas sistem ini adalah: {
+=A. Sistem tersebut harus dimasukkan ke dalam ruang lingkup pengujian audit karena potensi dampak materialnya sangat ekstrem bagi kelangsungan bisnis.
+~B. Sistem tersebut dikeluarkan dari ruang lingkup audit karena kemungkinan terjadinya (probabilitas) sangat kecil.
+~C. Sistem tersebut hanya perlu diaudit oleh petugas keamanan internal, bukan oleh auditor SI.
+~D. Menunda audit sistem ini sampai ancaman benar-benar terjadi.
+#### Analisis Taksonomi Bloom (Analisis): Matriks Risiko = Probabilitas x Dampak. Meskipun kejadiannya langka (Likelihood rendah), jika dampaknya adalah kebangkrutan atau keruntuhan sistem inti (Impact sangat tinggi), tingkat Risiko Inheren secara keseluruhan dinilai Tinggi. Pendekatan berbasis risiko mewajibkan auditor memprioritaskan area berdampak masif ini.
+}
+
+::Soal 61:: Auditor SI mendeteksi adanya *backdoor* tak berdokumen di sistem e-commerce yang memungkinkan administrator melewati otentikasi. Saat dikonfirmasi, manajer TI menyatakan bahwa *backdoor* itu dipasang secara sengaja untuk mempercepat perbaikan darurat saat sistem lumpuh, dan menolak untuk menghapusnya. Apa tindakan analitis selanjutnya dari auditor? {
+~A. Mengakhiri rapat dan menutup temuan karena manajer telah menerima risikonya.
+~B. Meminta bagian SDM untuk memecat manajer TI.
+=C. Mendokumentasikan eksposur kerentanan kritis tersebut dalam laporan akhir, beserta penolakan manajemen untuk memitigasinya, lalu mengeskalasikan masalah ini ke Komite Audit / Dewan Direksi.
+~D. Menghapus *backdoor* tersebut sendiri menggunakan hak akses auditor.
+#### Analisis Taksonomi Bloom (Analisis): Auditor tidak memiliki wewenang eksekutif untuk memaksa perbaikan (atau memecat/mengubah sistem). Jika manajemen level menengah menerima risiko yang berpotensi menghancurkan perusahaan, auditor harus menganalisis bahwa risiko ini melampaui "Risk Appetite" organisasi dan mengeskalasikannya ke otoritas tertinggi (Eskalasi Laporan).
+}
+
+::Soal 62:: Ketika mengaudit siklus pengembangan sistem, auditor memeriksa dokumentasi persetujuan pengguna (User Sign-off) pada fase *User Acceptance Testing* (UAT). Apa tujuan asurans analitis utama dari verifikasi ini? {
+=A. Memastikan bahwa pemilik proses bisnis secara formal memvalidasi bahwa sistem telah beroperasi sesuai kebutuhan fungsional mereka dan siap menanggung risiko untuk dipindahkan ke lingkungan produksi.
+~B. Memastikan bahwa perangkat lunak bebas dari semua kesalahan sintaks kode.
+~C. Memastikan bahwa vendor eksternal akan dibayar penuh.
+~D. Memastikan bahwa tidak ada lagi pengujian yang diperlukan seumur hidup aplikasi tersebut.
+#### Analisis Taksonomi Bloom (Analisis): *Sign-off* adalah kontrol akuntabilitas (Governance Control). Ini merupakan momen transisi tanggung jawab analitis dari tim pengembang TI kepada pemilik bisnis. Dengan menandatangani, bisnis mendeklarasikan bahwa mereka telah menguji alat tersebut dan alat itu secara fungsional memenuhi tujuan komersial mereka.
+}
+
+::Soal 63:: Untuk mengevaluasi kelemahan keamanan jaringan secara objektif, auditor sering menggunakan hasil pemindaian kerentanan (Vulnerability Scanning). Kelemahan analitis utama dari mengandalkan pemindai terotomatisasi ini sebagai bukti tunggal adalah: {
+~A. Pemindai kerentanan biasanya merusak sistem operasi server.
+~B. Pemindai memerlukan persetujuan pemerintah sebelum digunakan.
+=C. Alat otomatis rentan menghasilkan *False Positives* (positif palsu) yang tinggi dan tidak dapat mengevaluasi kelemahan logika bisnis atau efektivitas kontrol administratif.
+~D. Pemindai hanya dapat beroperasi pada sistem operasi sumber terbuka.
+#### Analisis Taksonomi Bloom (Analisis): Batasan alat. Pemindai hanya mencocokkan pola versi OS dengan basis data kerentanan yang diketahui (signature-based). Ia akan melaporkan kerentanan "X" meskipun portnya secara fisik sudah diblokir (False Positive). Bukti ini tidak definitif dan harus selalu dianalisis silang dengan verifikasi manual oleh auditor (penetration testing).
+}
+
+::Soal 64:: Di awal penugasan audit, auditor menyusun *Engagement Letter* (Surat Perikatan). Dokumen ini harus dikirimkan dan disetujui oleh manajemen auditee. Apa fungsi tata kelola analitis dari dokumen operasional ini? {
+~A. Menentukan nama staf TI yang akan dipecat jika audit gagal.
+=B. Mengomunikasikan secara formal tujuan, ruang lingkup (scope), batasan, metodologi pengujian, dan ekspektasi jadwal penyelesaian pelaporan antara tim audit dan entitas yang diaudit (mencegah *scope creep*).
+~C. Memberikan kewenangan penuh kepada auditor untuk mengubah konfigurasi basis data.
+~D. Menyalin seluruh isi dari *Audit Charter*.
+#### Analisis Taksonomi Bloom (Analisis): Jika *Audit Charter* adalah dokumen permanen departemen, *Engagement Letter* adalah "kontrak proyek" jangka pendek untuk satu siklus audit tertentu. Ini menganalisis manajemen harapan (expectation management) agar auditee tahu secara pasti apa yang akan diperiksa minggu ini dan apa yang tidak (batas yurisdiksi).
+}
+
+::Soal 65:: Selama pekerjaan lapangan (fieldwork), auditor mengamati staf Helpdesk dalam menangani panggilan telepon masuk terkait penyetelan ulang kata sandi. Pengamatan ini secara analitis rentan terhadap distorsi pembuktian yang dikenal sebagai efek Hawthorne (Hawthorne Effect). Fenomena ini merujuk pada: {
+=A. Pekerja cenderung mengubah (meningkatkan) perilaku mereka dan mematuhi prosedur secara sempurna hanya karena mereka sadar bahwa mereka sedang diamati oleh auditor.
+~B. Peralatan elektronik cenderung beroperasi lebih cepat jika diaudit pada siang hari.
+~C. Auditor kehilangan objektivitas setelah berbicara terlalu lama dengan auditee.
+~D. Data yang dikirim melalui jaringan nirkabel akan terdistorsi oleh sinyal telepon.
+#### Analisis Taksonomi Bloom (Analisis): *Observation* adalah metode pengumpulan bukti yang baik, tetapi analisis kualitas bukti menuntut auditor memahami kelemahannya. Efek Hawthorne mendistorsi realitas kontrol, mengharuskan auditor mencari bukti tambahan berupa rekaman historis (log tiket masa lalu) untuk memvalidasi apakah kinerja sempurna itu konsisten atau hanya "akting" sementara.
+}
+
+::Soal 66:: Dalam audit terintegrasi (Integrated Audit), seorang auditor finansial dan auditor sistem informasi bekerja dalam satu tim yang sama untuk menguji modul penggajian ERP. Pendekatan analitis ini dianggap sangat bernilai bagi organisasi karena: {
+~A. Mengurangi separuh gaji auditor yang terlibat.
+~B. Auditor finansial dapat diajari cara melakukan pemrograman (coding).
+=C. Menggabungkan pengujian kontrol proses bisnis manual dengan kontrol terotomatisasi (IT General Controls) untuk memberikan satu opini risiko yang komprehensif dan efisien tanpa tumpang tindih pengujian.
+~D. Memastikan departemen SDM tidak terlibat sama sekali dalam proses audit.
+#### Analisis Taksonomi Bloom (Analisis): Bisnis modern tidak memisahkan proses manual dan mesin. Mengaudit keuangan tanpa mengaudit sistem yang memprosesnya menghasilkan opini yang pincang. Audit terintegrasi menganalisis proses secara menyeluruh (End-to-End), menilai keandalan logika aplikasi TI dan kewajaran angka keuangan pelaporan secara holistik.
+}
+
+::Soal 67:: Jika sebuah organisasi menerapkan praktik *Control Self-Assessment* (CSA) dengan fasilitator lokakarya, apa peran analitis utama fasilitator tersebut dalam memastikan efektivitas CSA? {
+~A. Merancang struktur pangkalan data baru.
+~B. Memberikan opini wajar tanpa pengecualian terhadap laporan keuangan.
+=C. Memandu proses penilaian, mendorong partisipasi objektif dari staf operasional, mengelola dinamika kelompok, dan memastikan bahwa metodologi penilaian risiko diikuti secara konsisten.
+~D. Menerapkan sanksi pemotongan gaji bagi staf yang melaporkan kelemahan.
+#### Analisis Taksonomi Bloom (Analisis): Menganalisis peran fasilitator (sering kali auditor). Dalam lokakarya CSA, staf lini mengidentifikasi risiko mereka sendiri. Peran fasilitator bukanlah menjadi wasit atau polisi, melainkan "katalisator" yang memandu perbincangan agar tetap di jalur, netral, dan menghasilkan peta risiko yang terstruktur tanpa memihak.
+}
+
+::Soal 68:: Manajemen TI menyediakan laporan yang menyatakan bahwa 100% karyawan telah menyelesaikan pelatihan kesadaran keamanan siber (Security Awareness Training) sesuai kebijakan. Prosedur audit substantif analitis manakah yang *paling tepat* untuk memvalidasi keefektifan operasi (Operating Effectiveness) kontrol tersebut? {
+~A. Mengkonfirmasi kembali jumlah nama dalam laporan tersebut.
+~B. Mewawancarai pembuat laporan untuk memastikan keakuratannya.
+=C. Melaksanakan simulasi serangan rekayasa sosial rahasia (seperti kampanye *Phishing* buatan auditor) ke sejumlah karyawan untuk melihat berapa banyak yang masih gagal mendeteksi penipuan.
+~D. Meninjau faktur pembayaran dari vendor yang menyelenggarakan platform pelatihan.
+#### Analisis Taksonomi Bloom (Analisis): Membedakan desain vs efektivitas. Laporan daftar hadir (100% lulus) hanya membuktikan bahwa "Pelatihan dilaksanakan" (Desain). Itu tidak membuktikan bahwa "Otak karyawan telah berubah dan mereka menjadi waspada" (Efektivitas Operasi). Menguji perilaku dunia nyata melalui simulasi *Phishing* memberikan asurans keandalan kontrol yang sesungguhnya.
+}
+
+::Soal 69:: Auditor menggunakan metode *Variable Sampling* untuk mengevaluasi saldo persediaan barang fisik di dalam sistem manajemen gudang. Pemilihan metode persampelan statistik analitis ini paling relevan digunakan apabila tujuan auditor adalah untuk: {
+=A. Menentukan estimasi nilai moneter absolut dari kesalahan atau memvalidasi ketepatan total nilai saldo dalam suatu populasi (misalnya: mencari nilai Rupiah penyimpangan).
+~B. Menentukan tingkat persentase kesalahan (Error Rate) kejadian yang melanggar prosedur persetujuan.
+~C. Menemukan setidaknya satu kejadian penipuan (Fraud) yang disengaja.
+~D. Menilai warna kemasan barang di dalam gudang.
+#### Analisis Taksonomi Bloom (Analisis): *Variable Sampling* (Persampelan Pembolehubah) berkaitan dengan "Seberapa banyak/Berapa nilai Rupiahnya?" (Substantive Testing/Angka). Sebaliknya, *Attribute Sampling* berkaitan dengan "Berapa banyak kejadiannya/Apakah ada tanda tangan?" (Compliance Testing/Sifat Kualitatif).
+}
+
+::Soal 70:: Dalam mengeksekusi kerangka kerja tata kelola audit, Kepala Audit Internal (CAE) mengutamakan kepatuhan pada standar ISACA ITAF. Standar ini mensyaratkan prinsip *Due Professional Care* (Penjagaan Profesional yang Wajar). Secara analitis, apakah implikasi hukum dan profesional dari prinsip ini? {
+~A. Menjamin 100% bahwa tidak ada penipuan (fraud) yang akan pernah terjadi di perusahaan.
+~B. Auditor memiliki kekebalan hukum penuh dari pengadilan dalam situasi apa pun.
+=C. Auditor diharapkan melaksanakan tugasnya dengan kompetensi, ketelitian, skeptisisme profesional, dan mengumpulkan bukti yang memadai layaknya yang akan dilakukan oleh profesional setara dalam situasi yang sama (melindungi auditor dari tuduhan kelalaian/negligence).
+~D. Auditor diwajibkan menggunakan seluruh anggaran perjalanannya setiap tahun.
+#### Analisis Taksonomi Bloom (Analisis): *Due Care* adalah tameng profesional. Auditor tidak memberi jaminan absolut (Absolute Assurance) terhadap keberadaan penipuan. Jika kemudian terungkap penipuan material, auditor tidak bersalah selama mereka bisa membuktikan (lewat kertas kerja) bahwa mereka telah menerapkan pengujian yang wajar dan teliti sesuai standar industri.
+}
+
+::Soal 71:: Auditor SI meninjau prosedur pengumpulan log di sistem ERP. Log diatur agar disimpan selama 30 hari sebelum ditimpa (overwritten) karena masalah kapasitas disk lokal. Dari sudut pandang asurans analitis, kelemahan mendasar dari arsitektur penyimpanan ini adalah: {
+~A. 30 hari adalah waktu yang terlalu lama dan membebani server ERP.
+=B. Ketiadaan pengiriman log secara waktu nyata (real-time) ke server agregator eksternal terpusat (seperti SIEM) menyebabkan log rentan dimanipulasi/dihapus oleh peretas yang mengambil alih server lokal tersebut.
+~C. Log berisiko dikompresi menjadi format yang tidak dapat dibaca manusia.
+~D. Data ERP akan menjadi sumber terbuka (open-source).
+#### Analisis Taksonomi Bloom (Analisis): Keandalan jejak audit. Log keamanan tidak boleh disimpan di tempat perampokan terjadi. Jika penyerang mendapat akses 'root' ke server ERP, hal pertama yang mereka lakukan adalah menghapus log tersebut. Menganalisis ketahanan bukti: Log harus diekspor seketika ke fasilitas Write-Once-Read-Many (WORM) log sentral yang terpisah (seperti SIEM syslog).
+}
+
+::Soal 72:: Sebelum mempublikasikan laporan audit akhir ke Dewan Direksi, Kepala Audit menyebarkan draf laporan (Draft Report) kepada manajemen operasional yang telah diaudit. Tanggapan analitis apa yang diharapkan dari pihak manajemen dalam fase ini? {
+~A. Menentukan format dan jenis huruf yang digunakan dalam pencetakan laporan.
+~B. Menghapus semua temuan yang menunjukkan kelemahan departemen mereka.
+=C. Memverifikasi keakuratan fakta kondisi yang dilaporkan (memastikan tidak ada salah paham teknis) dan menyusun *Rencana Tindakan Korektif* beserta tenggat waktu perbaikannya.
+~D. Menyetujui kenaikan anggaran tahunan bagi tim audit internal.
+#### Analisis Taksonomi Bloom (Analisis): Laporan audit bukanlah elemen serangan mendadak (No Surprises Policy). Seringkali auditor salah menafsirkan konfigurasi karena keterbatasan waktu. Draf memberi peluang auditee untuk membantah dengan fakta baru, dan lebih penting lagi, memberikan ruang untuk mencantumkan komitmen rencana perbaikan mitigasi (Management Response).
+}
+
+::Soal 73:: Dalam perencanaan prosedur Analisis Data menggunakan peranti lunak CAATs, langkah pertama sebelum kueri dieksekusi adalah menetapkan integritas data sumber. Langkah analitis kontrol validasi manakah yang paling penting dilakukan saat menerima *file dump* dari pengelola basis data? {
+~A. Menyimpan *file dump* ke dalam *flashdisk* pribadi auditor.
+=B. Mengimpor data tersebut ke perangkat lunak audit, menghitung *Control Totals* (jumlah baris/nilai saldo agregat), dan membandingkannya dengan laporan produksi asli sistem (seperti buku besar) untuk membuktikan bahwa tidak ada data yang difilter atau hilang.
+~C. Menghapus kolom yang tidak relevan secara manual menggunakan Microsoft Excel.
+~D. Mengirimkan salinan data tersebut ke auditor eksternal melalui email terbuka.
+#### Analisis Taksonomi Bloom (Analisis): Validasi Kelengkapan (Completeness). Jika administrator TI tidak jujur, mereka bisa menghapus baris transaksi curang sebelum memberikan file "dump" ke auditor. Menjalankan *Control Totals* pada file yang diterima dan mencocokkannya dengan buku besar resmi menganalisis dan menjamin bahwa data yang akan diaudit adalah 100% lengkap dan utuh.
+}
+
+::Soal 74:: Auditor mengidentifikasi celah keamanan kritis pada portal pembayaran pelanggan. Karena anggaran departemen TI telah habis, manajer TI memutuskan untuk menunda perbaikan (patching) celah tersebut hingga tahun depan. Peran analitis tata kelola lanjutan dari auditor adalah: {
+~A. Mewajibkan staf audit TI menambal kerentanan tersebut sendiri pada malam hari.
+~B. Menghentikan sementara operasi portal pembayaran tersebut dengan mencabut kabel jaringan.
+=C. Mengomunikasikan tingkat sisa risiko (Residual Risk) yang muncul dari penundaan ini kepada pimpinan eksekutif dan memastikan bahwa manajemen puncak secara sadar menerima profil risiko tersebut secara formal.
+~D. Membiarkan masalah tersebut karena risiko adalah urusan operasional murni.
+#### Analisis Taksonomi Bloom (Analisis): Eskalasi "Risk Acceptance". Auditor bukan pemegang keputusan bisnis. Jika operasi memutuskan menerima risiko karena kendala sumber daya, auditor hanya memiliki wewenang untuk memastikan risiko tersebut dianalisis dengan benar dan diterima oleh tingkat wewenang yang sesuai dengan dampaknya (misalnya Direktur/CEO, bukan sekadar manajer tingkat menengah).
+}
+
+::Soal 75:: Sebuah organisasi merencanakan perpindahan dari sistem pemrosesan transaksi manual yang di atas kertas menuju sistem antarmuka terpusat (ERP). Berdasarkan metodologi Audit Berbasis Risiko, perubahan teknologi analitis ini menyebabkan dampak berupa: {
+=A. Menurunkan porsi pengujian substantif dengan ukuran sampel yang besar, dan meningkatkan ketergantungan pada pengujian kepatuhan atas Pengendalian Umum TI (IT General Controls) serta kontrol otomatis bawaan sistem.
+~B. Memastikan bahwa tidak ada lagi risiko penipuan finansial dalam perusahaan.
+~C. Membebaskan auditor dari keharusan menyusun Kertas Kerja (Working Papers).
+~D. Menggeser kewenangan persetujuan keuangan dari direksi kepada mesin.
+#### Analisis Taksonomi Bloom (Analisis): Metodologi asurans. Sistem komputer bekerja secara deterministik (jika rumusnya benar, ia akan memproses 1 juta transaksi dengan benar). Oleh karena itu, auditor secara analitis beralih dari menguji ribuan angka (Substantive) ke menguji stabilitas kode dan keamanan perubahannya (ITGC/Compliance); jika ITGC kuat, sistem diyakini menghasilkan angka yang benar.
+}
